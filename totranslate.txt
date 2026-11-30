@@ -650,7 +650,8 @@ https://en.wikipedia.org/wiki/Iraq	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Vatican_City	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Cuba	CLAIMED	pop-os:260057:codex	2026-11-30T10:11:47.834859+01:00
+https://en.wikipedia.org/wiki/Cuba	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Cairo
 https://en.wikipedia.org/wiki/Cape_Town
 https://en.wikipedia.org/wiki/Kinshasa
