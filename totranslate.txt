@@ -654,7 +654,7 @@ https://en.wikipedia.org/wiki/Cuba	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Cairo	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Cape_Town	CLAIMED	pop-os:260057:codex	2026-11-30T11:41:24.803898+01:00
+https://en.wikipedia.org/wiki/Cape_Town	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Kinshasa
 https://en.wikipedia.org/wiki/Lagos
 https://en.wikipedia.org/wiki/Nairobi
