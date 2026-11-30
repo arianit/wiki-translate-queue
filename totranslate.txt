@@ -31,7 +31,7 @@ https://en.wikipedia.org/wiki/Major_depressive_disorder	POSTED
 https://en.wikipedia.org/wiki/Asthma	POSTED
 https://en.wikipedia.org/wiki/Chronic_obstructive_pulmonary_disease	POSTED
 https://en.wikipedia.org/wiki/Pregnancy	POSTED
-https://en.wikipedia.org/wiki/Sexually_transmitted_infection	CLAIMED	pop-os:3649327:codex	2026-11-30T01:11:42.009382+01:00
+https://en.wikipedia.org/wiki/Sexually_transmitted_infection	CLAIMED	pop-os:260057:codex	2026-11-30T09:08:40.648052+01:00
 https://en.wikipedia.org/wiki/Childbirth	POSTED
 https://en.wikipedia.org/wiki/Birth_control	POSTED
 https://en.wikipedia.org/wiki/Ovarian_cancer	POSTED gpt-6-luna@codex
