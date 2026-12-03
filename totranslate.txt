@@ -484,7 +484,7 @@ https://en.wikipedia.org/wiki/Nationalism	POSTED	gpt-6-luna@codex	review=gpt-6-l
 https://en.wikipedia.org/wiki/Socialism	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/State_(polity)	FAILED	gpt-6-luna@codex
 
-https://en.wikipedia.org/wiki/Economics	CLAIMED	pop-os:260057:codex	2026-11-30T09:09:52.534093+01:00
+https://en.wikipedia.org/wiki/Economics	CLAIMED	pop-os:804962:codex	2026-12-03T22:28:25.079841+01:00
 https://en.wikipedia.org/wiki/Euro	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/United_States_dollar	FAILED	gpt-6-luna@codex
 
