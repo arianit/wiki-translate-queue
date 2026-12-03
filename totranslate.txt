@@ -11,7 +11,8 @@ https://en.wikipedia.org/wiki/1%25_rule	FAILED	claude-haiku-5-5@claude_code
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Wikipedia	FAILED	claude-haiku-5-5@claude_code
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Encyclopedia	CLAIMED	pop-os:874720:claude_code	2026-12-03T19:47:24.133869+01:00
+https://en.wikipedia.org/wiki/Encyclopedia	FAILED	claude-haiku-5-5@claude_code
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Free_content
 https://en.wikipedia.org/wiki/Wiki
 
