@@ -655,7 +655,8 @@ https://en.wikipedia.org/wiki/Cairo	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Cape_Town	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Kinshasa	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Lagos	CLAIMED	pop-os:804962:codex	2026-12-03T23:54:20.350085+01:00
+https://en.wikipedia.org/wiki/Lagos	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Nairobi
 https://en.wikipedia.org/wiki/Baghdad
 https://en.wikipedia.org/wiki/Bangkok
