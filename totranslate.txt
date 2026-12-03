@@ -657,7 +657,7 @@ https://en.wikipedia.org/wiki/Kinshasa	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Lagos	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Nairobi
+https://en.wikipedia.org/wiki/Nairobi	CLAIMED	pop-os:804962:codex	2026-12-04T00:36:14.494433+01:00
 https://en.wikipedia.org/wiki/Baghdad
 https://en.wikipedia.org/wiki/Bangkok
 https://en.wikipedia.org/wiki/Beijing
