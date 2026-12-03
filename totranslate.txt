@@ -6,6 +6,14 @@
 # line whose timestamp is stale is treated as abandoned and reclaimed).
 # Shared across machines via git — see README.md.
 
+#NEW
+https://en.wikipedia.org/wiki/1%25_rule	CLAIMED	pop-os:874720:claude_code	2026-12-03T19:17:27.663021+01:00
+https://en.wikipedia.org/wiki/Wikipedia
+https://en.wikipedia.org/wiki/Encyclopedia
+https://en.wikipedia.org/wiki/Free_content
+https://en.wikipedia.org/wiki/Wiki
+
+
 #HEALTH
 https://en.wikipedia.org/wiki/Vaccine	POSTED
 https://en.wikipedia.org/wiki/MMR_vaccine	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
@@ -617,33 +625,19 @@ https://en.wikipedia.org/wiki/City	FAILED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Continent	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Forest	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Mountain	FPOSTED	claude-haiku-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Desert	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/North_Pole	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Ocean	POSTED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/River	POSTED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Sea	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/South_Pole	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Antarctica	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Asia	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Middle_East	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Oceania	POSTED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/South_America	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Ethiopia	FAILED	claude-sonnet-5-5@claude_code
-
 https://en.wikipedia.org/wiki/Sudan	FAILED	gpt-6-luna@codex
-
 https://en.wikipedia.org/wiki/Tanzania	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Iraq	FAILED	gpt-6-luna@codex
@@ -724,7 +718,7 @@ https://en.wikipedia.org/wiki/Himalayas
 https://en.wikipedia.org/wiki/Mount_Kilimanjaro
 https://en.wikipedia.org/wiki/Rocky_Mountains
 https://en.wikipedia.org/wiki/Sahara
-
+https://en.wikipedia.org/wiki/Adriatic Sea
 
 # Vital articles: Technology (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Technology
