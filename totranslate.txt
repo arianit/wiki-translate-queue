@@ -15,7 +15,7 @@ https://en.wikipedia.org/wiki/Encyclopedia	FAILED	claude-haiku-5-5@claude_code
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Free_content	FAILED	claude-haiku-5-5@claude_code
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Wiki	CLAIMED	pop-os:804962:codex	2026-12-03T21:40:11.238435+01:00
+https://en.wikipedia.org/wiki/Wiki	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 
 
 #HEALTH
