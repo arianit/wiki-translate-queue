@@ -661,7 +661,8 @@ https://en.wikipedia.org/wiki/Nairobi	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Baghdad	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Bangkok	CLAIMED	pop-os:804962:codex	2026-12-04T01:36:59.081942+01:00
+https://en.wikipedia.org/wiki/Bangkok	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Beijing
 https://en.wikipedia.org/wiki/Damascus
 https://en.wikipedia.org/wiki/Delhi
