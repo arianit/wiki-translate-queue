@@ -691,7 +691,8 @@ https://en.wikipedia.org/wiki/Tehran	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Tokyo	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Amsterdam	CLAIMED	pop-os:1660559:codex	2026-12-05T10:06:08.321375+01:00
+https://en.wikipedia.org/wiki/Amsterdam	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Athens
 https://en.wikipedia.org/wiki/Berlin
 https://en.wikipedia.org/wiki/City_of_Brussels
