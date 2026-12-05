@@ -684,7 +684,7 @@ https://en.wikipedia.org/wiki/Mecca	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Mumbai	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Seoul
+https://en.wikipedia.org/wiki/Seoul	CLAIMED	pop-os:1660559:codex	2026-12-05T04:49:51.429939+01:00
 https://en.wikipedia.org/wiki/Shanghai
 https://en.wikipedia.org/wiki/Tehran
 https://en.wikipedia.org/wiki/Tokyo
