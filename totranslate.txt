@@ -124,7 +124,7 @@ https://en.wikipedia.org/wiki/Comet	POSTED	claude-haiku-5-5@claude_code	review=c
 https://en.wikipedia.org/wiki/Galaxy	POSTED	gpt-6-luna@codex	review=claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Moon	POSTED	gpt-6-luna@codex	review=claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Solar_System	FAILED	gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Spaceflight	CLAIMED	pop-os:1660559:codex	2026-12-04T22:56:29.159270+01:00
+https://en.wikipedia.org/wiki/Spaceflight	CLAIMED	pop-os:51766:codex	2026-12-08T19:50:01.929369+01:00
 https://en.wikipedia.org/wiki/Star	POSTED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Universe	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Botany	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
