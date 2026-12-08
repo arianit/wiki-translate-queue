@@ -152,7 +152,7 @@ https://en.wikipedia.org/wiki/Chemical_compound	POSTED	claude-haiku-5-5@claude_c
 https://en.wikipedia.org/wiki/Chemical_element	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Organic_chemistry	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Molecule	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Analytical_chemistry	CLAIMED	pop-os:1660559:codex	2026-12-04T22:56:45.703794+01:00
+https://en.wikipedia.org/wiki/Analytical_chemistry	CLAIMED	pop-os:51766:codex	2026-12-08T19:50:20.025133+01:00
 https://en.wikipedia.org/wiki/Physical_chemistry	CLAIMED	pop-os:1660559:codex	2026-12-04T22:56:52.781292+01:00
 https://en.wikipedia.org/wiki/Climate	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Water_cycle	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
