@@ -594,7 +594,7 @@ https://en.wikipedia.org/wiki/Iron_Age	FAILED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Maya_civilization	FAILED	claude-haiku-5-5@claude_code
 
 https://en.wikipedia.org/wiki/Mesopotamia	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Prehistory	CLAIMED	pop-os:52286:codex	2026-12-08T19:51:55.496316+01:00
+https://en.wikipedia.org/wiki/Prehistory	CLAIMED	pop-os:226101:codex	2026-12-09T21:59:49.082353+01:00
 https://en.wikipedia.org/wiki/Sumer	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Stone_Age	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Tang_dynasty	FAILED	claude-haiku-5-5@claude_code
