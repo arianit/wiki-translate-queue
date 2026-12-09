@@ -24,7 +24,7 @@ https://en.wikipedia.org/wiki/MMR_vaccine	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Smallpox_vaccine	POSTED
 https://en.wikipedia.org/wiki/Influenza_vaccine	POSTED
 https://en.wikipedia.org/wiki/Influenza	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Common_cold	CLAIMED	pop-os:51766:codex	2026-12-08T19:49:48.255417+01:00
+https://en.wikipedia.org/wiki/Common_cold	CLAIMED	pop-os:52286:codex	2026-12-09T01:20:04.841568+01:00
 https://en.wikipedia.org/wiki/Coronary_artery_disease	POSTED
 https://en.wikipedia.org/wiki/Gingivitis	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Headache	POSTED
