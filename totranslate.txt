@@ -704,7 +704,7 @@ https://en.wikipedia.org/wiki/Berlin	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/City_of_Brussels	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Istanbul	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Madrid	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Moscow
+https://en.wikipedia.org/wiki/Moscow	CLAIMED	pop-os:226101:codex	2026-12-10T04:50:51.213969+01:00
 https://en.wikipedia.org/wiki/Rome
 https://en.wikipedia.org/wiki/Saint_Petersburg
 https://en.wikipedia.org/wiki/Vienna
