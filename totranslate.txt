@@ -91,7 +91,7 @@ https://en.wikipedia.org/wiki/Stroke	POSTED	gpt-6-luna@codex	review=gpt-6-luna@c
 https://en.wikipedia.org/wiki/Infection POSTED	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Vaccine-preventable_disease	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/HIV/AIDS CLAIMED	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Multiple_sclerosis	DONE 	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Multiple_sclerosis	POSTED
 
 # Vital articles: SCIENCE (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Medicine	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
@@ -150,14 +150,14 @@ https://en.wikipedia.org/wiki/Inorganic_chemistry	DONE	 laude-haiku-5-5@claude_c
 https://en.wikipedia.org/wiki/Biochemistry	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Chemical_compound	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Chemical_element	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Organic_chemistry	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Organic_chemistry	POSTED
 https://en.wikipedia.org/wiki/Molecule	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Analytical_chemistry	CLAIMED	pop-os:27839:codex	2026-12-11T05:11:34.925648+01:00
 https://en.wikipedia.org/wiki/Physical_chemistry	CLAIMED	pop-os:27839:codex	2026-12-11T05:11:40.773961+01:00
 https://en.wikipedia.org/wiki/Climate	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Water_cycle	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/El_Ni%C3%B1o	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Earthquake	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Earthquake	POSTED
 https://en.wikipedia.org/wiki/Geology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Natural_disaster	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Volcano	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
@@ -404,10 +404,10 @@ https://en.wikipedia.org/wiki/Black_hole	POSTED	claude-haiku-5-5@claude_code	rev
 https://en.wikipedia.org/wiki/Europe	POSTED
 https://en.wikipedia.org/wiki/Mexico_City	POSTED
 https://en.wikipedia.org/wiki/Stanley_Kubrick	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Frida_Kahlo	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Frida_Kahlo	POSTED
 https://en.wikipedia.org/wiki/Nigeria	POSTED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Christopher_Columbus	FAILED	claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Mount_Everest	DONE	gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Mount_Everest	POSTED
 # reason: opencode_go 5-hour usage limit hit mid-article; fallback model claude-sonnet-5-5 is not a valid opencode model id
 https://en.wikipedia.org/wiki/Fyodor_Dostoevsky	DONE	codex@codex	repaired=assembly+review
 https://en.wikipedia.org/wiki/Thailand	DONE	codex@codex	repaired=assembly+review
@@ -444,7 +444,7 @@ https://en.wikipedia.org/wiki/Beauty	POSTED
 https://en.wikipedia.org/wiki/Confucianism	DONE	opencode-go/deepseek-v4.1-flash@opencode_go	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Ethics	POSTED
 https://en.wikipedia.org/wiki/Knowledge	POSTED
-https://en.wikipedia.org/wiki/Philosophy	DONE	opencode-go/deepseek-v4.1-flash@opencode_go	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Philosophy	POSTED
 
 
 # Vital articles: Religion (List of articles every Wikipedia should have)
@@ -477,7 +477,7 @@ https://en.wikipedia.org/wiki/Child	POSTED
 https://en.wikipedia.org/wiki/Marriage	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Diplomacy	POSTED
 https://en.wikipedia.org/wiki/Government	POSTED
-https://en.wikipedia.org/wiki/Democracy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Democracy	POSTED
 https://en.wikipedia.org/wiki/Monarchy	POSTED
 https://en.wikipedia.org/wiki/Republic	POSTED
 https://en.wikipedia.org/wiki/Capitalism	POSTED
@@ -533,13 +533,13 @@ https://en.wikipedia.org/wiki/Russian_language	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Sanskrit	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Spanish_language	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Swahili	FAILED	claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Turkish_language	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Linguistics	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Grammar	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Turkish_language	POSTED
+https://en.wikipedia.org/wiki/Linguistics	POSTED
+https://en.wikipedia.org/wiki/Grammar	POSTED
 https://en.wikipedia.org/wiki/Word	POSTED
 https://en.wikipedia.org/wiki/Phoneme	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Syllable	FAILED	gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Writing_system	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Writing_system	POSTED
 https://en.wikipedia.org/wiki/Arabic_script	FAILED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Chinese_characters	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Cyrillic_script	FAILED	claude-haiku-5-5@claude_code
@@ -705,8 +705,8 @@ https://en.wikipedia.org/wiki/City_of_Brussels	DONE	gpt-6-luna@codex	review=gpt-
 https://en.wikipedia.org/wiki/Istanbul	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Madrid	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Moscow	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Rome	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Saint_Petersburg	CLAIMED	pop-os:27839:codex	2026-12-11T17:40:58.239664+01:00
+https://en.wikipedia.org/wiki/Rome	CLAIMED	pop-os:27839:codex	2026-12-11T07:04:53.691327+01:00
+https://en.wikipedia.org/wiki/Saint_Petersburg	CLAIMED	pop-os:571808:codex	2026-12-11T19:07:56.884553+01:00
 https://en.wikipedia.org/wiki/Vienna
 https://en.wikipedia.org/wiki/Bogot%C3%A1
 https://en.wikipedia.org/wiki/Buenos_Aires
