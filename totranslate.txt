@@ -705,7 +705,7 @@ https://en.wikipedia.org/wiki/City_of_Brussels	DONE	gpt-6-luna@codex	review=gpt-
 https://en.wikipedia.org/wiki/Istanbul	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Madrid	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Moscow	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Rome	CLAIMED	pop-os:27839:codex	2026-12-11T07:04:53.691327+01:00
+https://en.wikipedia.org/wiki/Rome	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Saint_Petersburg
 https://en.wikipedia.org/wiki/Vienna
 https://en.wikipedia.org/wiki/Bogot%C3%A1
