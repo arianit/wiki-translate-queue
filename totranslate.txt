@@ -710,7 +710,7 @@ https://en.wikipedia.org/wiki/Saint_Petersburg	DONE	claude-sonnet-5-5@claude_cod
 https://en.wikipedia.org/wiki/Vienna	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Bogot%C3%A1	DONE	claude-sonnet-5-5@claude_code	review=claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Buenos_Aires	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Rio_de_Janeiro	CLAIMED	pop-os:27839:codex	2026-12-12T03:31:58.295605+01:00
+https://en.wikipedia.org/wiki/Rio_de_Janeiro	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/S%C3%A3o_Paulo	CLAIMED	pop-os:571808:codex	2026-12-12T04:28:48.661187+01:00
 https://en.wikipedia.org/wiki/Sydney
 https://en.wikipedia.org/wiki/Amazon_River
