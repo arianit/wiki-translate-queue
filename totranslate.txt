@@ -24,7 +24,7 @@ https://en.wikipedia.org/wiki/MMR_vaccine	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Smallpox_vaccine	POSTED
 https://en.wikipedia.org/wiki/Influenza_vaccine	POSTED
 https://en.wikipedia.org/wiki/Influenza	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Common_cold	CLAIMED	pop-os:571808:codex	2026-12-12T06:23:37.426179+01:00
+https://en.wikipedia.org/wiki/Common_cold	CLAIMED	pop-os:1260774:codex	2026-12-12T22:38:49.304310+01:00
 https://en.wikipedia.org/wiki/Coronary_artery_disease	POSTED
 https://en.wikipedia.org/wiki/Gingivitis	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Headache	POSTED
@@ -142,7 +142,7 @@ https://en.wikipedia.org/wiki/Archaea	FAILED	gpt-6-luna@codex
 	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Bacteria	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Fungus	FAILED	gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Plant	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Plant	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Protist	FAILED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Anatomy	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Cell_(biology)	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
@@ -169,8 +169,8 @@ https://en.wikipedia.org/wiki/Classical_mechanics	DONE	 claude-haiku-5-5@claude_
 https://en.wikipedia.org/wiki/Force	CLAIMED	pop-os:571808:codex	2026-12-12T06:24:24.645060+01:00
 https://en.wikipedia.org/wiki/Magnet	CLAIMED	pop-os:571808:codex	2026-12-12T06:24:32.686402+01:00
 https://en.wikipedia.org/wiki/Mass	FAILED	claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Metal	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Nuclear_fission	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Metal	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Nuclear_fission	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/State_of_matter	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Quantum_mechanics	FAILED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Radioactivity	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
@@ -334,7 +334,7 @@ https://en.wikipedia.org/wiki/Artificial_intelligence	DONE
 https://en.wikipedia.org/wiki/Singapore	DONE	opencode-go/deepseek-v4.1-flash@opencode_go
 https://en.wikipedia.org/wiki/Russia	DONE	opencode-go/deepseek-v4.1-flash@opencode_go
 https://en.wikipedia.org/wiki/France	DONE
-https://en.wikipedia.org/wiki/World_War_I	DONE
+https://en.wikipedia.org/wiki/World_War_I	POSTED
 https://en.wikipedia.org/wiki/Japan	DONE	opencode-go/deepseek-v4.1-flash@opencode_go
 https://en.wikipedia.org/wiki/Napoleon	DONE	claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Abraham_Lincoln	DONE
@@ -434,7 +434,7 @@ https://en.wikipedia.org/wiki/Ferdinand_Castriota	POSTED
 
 https://en.wikipedia.org/wiki/Cluj-Napoca	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Babe%C8%99-Bolyai_University	POSTED
-https://en.wikipedia.org/wiki/Open_science	DONE	opencode-go/deepseek-v4.1-flash@opencode_go	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Open_science	POSTED	opencode-go/deepseek-v4.1-flash@opencode_go	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/OpenRocket	DONE	opencode-go/deepseek-v4.1-flash@opencode_go	review=gpt-6-luna@codex
 
 
@@ -465,7 +465,7 @@ https://en.wikipedia.org/wiki/Taoism	DONE	gpt-6-luna@codex	review=gpt-6-luna@cod
 https://en.wikipedia.org/wiki/Zoroastrianism	FAILED	gpt-6-luna@codex
 
 # Vital articles: Social sciences (List of articles every Wikipedia should have)
-https://en.wikipedia.org/wiki/Society	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Society	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Civilization	POSTED
 https://en.wikipedia.org/wiki/Education	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Emotion	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
@@ -553,7 +553,7 @@ https://en.wikipedia.org/wiki/Prose	POSTED	claude-haiku-5-5@claude_code	review=c
 https://en.wikipedia.org/wiki/The_Art_of_War	POSTED
 https://en.wikpedia.org/wiki/Fiction	FAILED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/One_Thousand_and_One_Nights	FAILED	claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Novel	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Novel	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/The_Tale_of_Genji	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Poetry	POSTED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Epic_of_Gilgamesh	POSTED
