@@ -708,7 +708,7 @@ https://en.wikipedia.org/wiki/Moscow	DONE	gpt-6-luna@codex	review=gpt-6-luna@cod
 https://en.wikipedia.org/wiki/Rome	CLAIMED	pop-os:27839:codex	2026-12-11T07:04:53.691327+01:00
 https://en.wikipedia.org/wiki/Saint_Petersburg	DONE	claude-sonnet-5-5@claude_code	review=claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Vienna	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Bogot%C3%A1	CLAIMED	pop-os:27839:codex	2026-12-11T22:35:12.912905+01:00
+https://en.wikipedia.org/wiki/Bogot%C3%A1	DONE	claude-sonnet-5-5@claude_code	review=claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Buenos_Aires	CLAIMED	pop-os:571808:codex	2026-12-11T23:45:22.591271+01:00
 https://en.wikipedia.org/wiki/Rio_de_Janeiro
 https://en.wikipedia.org/wiki/S%C3%A3o_Paulo
