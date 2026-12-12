@@ -720,7 +720,8 @@ https://en.wikipedia.org/wiki/Amazon_River	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Arctic_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Atlantic_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Baltic_Sea	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Black_Sea	CLAIMED	pop-os:1260774:codex	2026-12-12T23:21:15.396106+01:00
+https://en.wikipedia.org/wiki/Black_Sea	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Caribbean_Sea
 https://en.wikipedia.org/wiki/Caspian_Sea
 https://en.wikipedia.org/wiki/Congo_River
