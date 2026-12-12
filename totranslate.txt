@@ -717,7 +717,7 @@ https://en.wikipedia.org/wiki/Sydney	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Amazon_River	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Arctic_Ocean	CLAIMED	pop-os:571808:codex	2026-12-12T06:44:37.676589+01:00
+https://en.wikipedia.org/wiki/Arctic_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Atlantic_Ocean
 https://en.wikipedia.org/wiki/Baltic_Sea
 https://en.wikipedia.org/wiki/Black_Sea
