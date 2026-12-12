@@ -714,7 +714,8 @@ https://en.wikipedia.org/wiki/Rio_de_Janeiro	DONE	gpt-6-luna@codex	review=gpt-6-
 https://en.wikipedia.org/wiki/S%C3%A3o_Paulo	CLAIMED	pop-os:571808:codex	2026-12-12T04:28:48.661187+01:00
 https://en.wikipedia.org/wiki/Sydney	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Amazon_River	CLAIMED	pop-os:27839:codex	2026-12-12T06:03:24.163580+01:00
+https://en.wikipedia.org/wiki/Amazon_River	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Arctic_Ocean
 https://en.wikipedia.org/wiki/Atlantic_Ocean
 https://en.wikipedia.org/wiki/Baltic_Sea
