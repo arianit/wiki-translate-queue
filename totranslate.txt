@@ -730,7 +730,7 @@ https://en.wikipedia.org/wiki/Ganges	DONE	gpt-6-luna@codex	review=gpt-6-luna@cod
 https://en.wikipedia.org/wiki/Great_Barrier_Reef	CLAIMED	pop-os:1260774:codex	2026-12-13T02:05:12.412432+01:00
 https://en.wikipedia.org/wiki/Great_Lakes	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Indian_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Indus_River	CLAIMED	pop-os:1260774:codex	2026-12-13T03:51:57.368999+01:00
+https://en.wikipedia.org/wiki/Indus_River	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Lake_Baikal
 https://en.wikipedia.org/wiki/Lake_Victoria
 https://en.wikipedia.org/wiki/Mississippi_River
