@@ -726,7 +726,7 @@ https://en.wikipedia.org/wiki/Caribbean_Sea	DONE	gpt-6-luna@codex	review=gpt-6-l
 https://en.wikipedia.org/wiki/Caspian_Sea	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Congo_River	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Ganges	CLAIMED	pop-os:1260774:codex	2026-12-13T00:36:40.585140+01:00
+https://en.wikipedia.org/wiki/Ganges	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Great_Barrier_Reef
 https://en.wikipedia.org/wiki/Great_Lakes
 https://en.wikipedia.org/wiki/Indian_Ocean
