@@ -735,7 +735,7 @@ https://en.wikipedia.org/wiki/Lake_Baikal	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Lake_Victoria	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Mississippi_River	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Niger_River	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Nile
+https://en.wikipedia.org/wiki/Nile	CLAIMED	pop-os:1682843:codex	2026-12-13T22:20:13.871440+01:00
 https://en.wikipedia.org/wiki/North_Sea
 https://en.wikipedia.org/wiki/Pacific_Ocean
 https://en.wikipedia.org/wiki/Panama_Canal
