@@ -731,7 +731,7 @@ https://en.wikipedia.org/wiki/Great_Barrier_Reef	CLAIMED	pop-os:1260774:codex	20
 https://en.wikipedia.org/wiki/Great_Lakes	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Indian_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Indus_River	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Lake_Baikal
+https://en.wikipedia.org/wiki/Lake_Baikal	CLAIMED	pop-os:1260774:codex	2026-12-13T04:47:38.458959+01:00
 https://en.wikipedia.org/wiki/Lake_Victoria
 https://en.wikipedia.org/wiki/Mississippi_River
 https://en.wikipedia.org/wiki/Niger_River
