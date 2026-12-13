@@ -732,7 +732,7 @@ https://en.wikipedia.org/wiki/Great_Lakes	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Indian_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Indus_River	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Lake_Baikal	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Lake_Victoria	CLAIMED	pop-os:1682843:codex	2026-12-13T19:43:29.580784+01:00
+https://en.wikipedia.org/wiki/Lake_Victoria	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Mississippi_River
 https://en.wikipedia.org/wiki/Niger_River
 https://en.wikipedia.org/wiki/Nile
