@@ -737,7 +737,7 @@ https://en.wikipedia.org/wiki/Mississippi_River	DONE	gpt-6-luna@codex	review=gpt
 https://en.wikipedia.org/wiki/Niger_River	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Nile	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/North_Sea	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Pacific_Ocean	CLAIMED	pop-os:1682843:codex	2026-12-14T19:11:50.144992+01:00
+https://en.wikipedia.org/wiki/Pacific_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Panama_Canal
 https://en.wikipedia.org/wiki/Rhine
 https://en.wikipedia.org/wiki/South_China_Sea
