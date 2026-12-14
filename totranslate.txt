@@ -740,7 +740,8 @@ https://en.wikipedia.org/wiki/North_Sea	DONE	gpt-6-luna@codex	review=gpt-6-luna@
 https://en.wikipedia.org/wiki/Pacific_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Panama_Canal	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Rhine	CLAIMED	pop-os:1682843:codex	2026-12-14T20:08:44.568893+01:00
+https://en.wikipedia.org/wiki/Rhine	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/South_China_Sea
 https://en.wikipedia.org/wiki/Suez_Canal
 https://en.wikipedia.org/wiki/Southern_Ocean
