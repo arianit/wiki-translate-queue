@@ -167,7 +167,7 @@ https://en.wikipedia.org/wiki/Energy	POSTED	claude-haiku-5-5@claude_code	review=
 https://en.wikipedia.org/wiki/Electromagnetic_radiation	DONE	 claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Classical_mechanics	DONE	 claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Force	CLAIMED	pop-os:2153937:codex	2026-12-16T18:32:16.112048+01:00
-https://en.wikipedia.org/wiki/Magnet	CLAIMED	pop-os:1682843:codex	2026-12-13T19:42:39.178878+01:00
+https://en.wikipedia.org/wiki/Magnet	CLAIMED	pop-os:2153937:codex	2026-12-16T18:32:23.537251+01:00
 https://en.wikipedia.org/wiki/Mass	FAILED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Metal	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Nuclear_fission	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
