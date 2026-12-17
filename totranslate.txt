@@ -752,7 +752,7 @@ https://en.wikipedia.org/wiki/Yangtze	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Yellow_River	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Alps	CLAIMED	pop-os:2153937:codex	2026-12-17T06:32:18.843076+01:00
+https://en.wikipedia.org/wiki/Alps	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Andes
 https://en.wikipedia.org/wiki/Himalayas
 https://en.wikipedia.org/wiki/Mount_Kilimanjaro
