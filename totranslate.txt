@@ -750,7 +750,7 @@ https://en.wikipedia.org/wiki/Southern_Ocean	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Volga	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Yangtze	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Yellow_River
+https://en.wikipedia.org/wiki/Yellow_River	CLAIMED	pop-os:2153937:codex	2026-12-17T01:49:27.481418+01:00
 https://en.wikipedia.org/wiki/Alps
 https://en.wikipedia.org/wiki/Andes
 https://en.wikipedia.org/wiki/Himalayas
