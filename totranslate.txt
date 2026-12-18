@@ -764,7 +764,7 @@ https://en.wikipedia.org/wiki/Adriatic Sea	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 
 # Vital articles: Technology (List of articles every Wikipedia should have)
-https://en.wikipedia.org/wiki/Technology
+https://en.wikipedia.org/wiki/Technology	CLAIMED	pop-os:2381852:codex	2026-12-18T19:09:04.632903+01:00
 https://en.wikipedia.org/wiki/Biotechnology
 https://en.wikipedia.org/wiki/Clothing
 https://en.wikipedia.org/wiki/Engineering
