@@ -765,7 +765,7 @@ https://en.wikipedia.org/wiki/Adriatic Sea	POSTED
 
 # Vital articles: Technology (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Technology	POSTED
-https://en.wikipedia.org/wiki/Biotechnology	CLAIMED	pop-os:2381852:codex	2026-12-18T19:38:53.347315+01:00
+https://en.wikipedia.org/wiki/Biotechnology	CLAIMED	pop-os:8959:codex	2026-12-18T23:47:39.202662+01:00
 https://en.wikipedia.org/wiki/Clothing
 https://en.wikipedia.org/wiki/Engineering
 https://en.wikipedia.org/wiki/Metallurgy
