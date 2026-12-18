@@ -760,7 +760,7 @@ https://en.wikipedia.org/wiki/Rocky_Mountains	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Sahara	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Adriatic Sea
+https://en.wikipedia.org/wiki/Adriatic Sea	CLAIMED	pop-os:2381852:codex	2026-12-18T17:22:46.830781+01:00
 
 # Vital articles: Technology (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Technology
