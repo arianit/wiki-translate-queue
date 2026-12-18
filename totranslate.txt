@@ -766,7 +766,7 @@ https://en.wikipedia.org/wiki/Adriatic Sea	POSTED
 # Vital articles: Technology (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Technology	POSTED
 https://en.wikipedia.org/wiki/Biotechnology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Clothing
+https://en.wikipedia.org/wiki/Clothing	CLAIMED	pop-os:8959:codex	2026-12-19T00:06:22.333688+01:00
 https://en.wikipedia.org/wiki/Engineering
 https://en.wikipedia.org/wiki/Metallurgy
 https://en.wikipedia.org/wiki/Nanotechnology
