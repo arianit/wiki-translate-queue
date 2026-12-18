@@ -767,7 +767,7 @@ https://en.wikipedia.org/wiki/Adriatic Sea	POSTED
 https://en.wikipedia.org/wiki/Technology	POSTED
 https://en.wikipedia.org/wiki/Biotechnology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Clothing	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Engineering
+https://en.wikipedia.org/wiki/Engineering	CLAIMED	pop-os:8959:codex	2026-12-19T00:31:13.392628+01:00
 https://en.wikipedia.org/wiki/Metallurgy
 https://en.wikipedia.org/wiki/Nanotechnology
 https://en.wikipedia.org/wiki/Communication
