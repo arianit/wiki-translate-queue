@@ -356,7 +356,7 @@ https://en.wikipedia.org/wiki/Soviet_Union	POSTED
 https://en.wikipedia.org/wiki/William_Shakespeare	DONE	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Colombia	DONE	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Joseph_Stalin	POSTED
-https://en.wikipedia.org/wiki/English_language	DONE	gpt-6-luna@codex
+https://en.wikipedia.org/wiki/English_language	POSTED
 https://en.wikipedia.org/wiki/Pakistan	DONE	codex@codex	repaired=assembly+review
 https://en.wikipedia.org/wiki/Genghis_Khan	DONE	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Philippines	DONE	gpt-6-luna@codex
@@ -765,7 +765,7 @@ https://en.wikipedia.org/wiki/Adriatic Sea	POSTED
 
 # Vital articles: Technology (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Technology	POSTED
-https://en.wikipedia.org/wiki/Biotechnology	CLAIMED	pop-os:8959:codex	2026-12-18T23:47:39.202662+01:00
+https://en.wikipedia.org/wiki/Biotechnology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Clothing
 https://en.wikipedia.org/wiki/Engineering
 https://en.wikipedia.org/wiki/Metallurgy
