@@ -756,7 +756,8 @@ https://en.wikipedia.org/wiki/Alps	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Andes	CLAIMED	pop-os:2381852:codex	2026-12-17T21:48:44.835318+01:00
 https://en.wikipedia.org/wiki/Himalayas	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Mount_Kilimanjaro	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Rocky_Mountains	CLAIMED	pop-os:2381852:codex	2026-12-18T03:24:28.131680+01:00
+https://en.wikipedia.org/wiki/Rocky_Mountains	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Sahara
 https://en.wikipedia.org/wiki/Adriatic Sea
 
