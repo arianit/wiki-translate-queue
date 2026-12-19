@@ -728,7 +728,7 @@ https://en.wikipedia.org/wiki/Caspian_Sea	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Congo_River	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Ganges	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Great_Barrier_Reef	CLAIMED	pop-os:8959:codex	2026-12-18T23:47:32.416068+01:00
+https://en.wikipedia.org/wiki/Great_Barrier_Reef	CLAIMED	pop-os:335073:codex	2026-12-19T12:20:30.151133+01:00
 https://en.wikipedia.org/wiki/Great_Lakes	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Indian_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Indus_River	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
