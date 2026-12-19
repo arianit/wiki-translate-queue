@@ -768,7 +768,7 @@ https://en.wikipedia.org/wiki/Technology	POSTED
 https://en.wikipedia.org/wiki/Biotechnology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Clothing	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Engineering	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Metallurgy	CLAIMED	pop-os:8959:codex	2026-12-19T01:04:33.176323+01:00
+https://en.wikipedia.org/wiki/Metallurgy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Nanotechnology
 https://en.wikipedia.org/wiki/Communication
 https://en.wikipedia.org/wiki/Information
