@@ -11,7 +11,7 @@ https://en.wikipedia.org/wiki/1%25_rule	FAILED	claude-haiku-5-5@claude_code
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Wikipedia	FAILED	claude-haiku-5-5@claude_code
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Encyclopedia	FAILED	claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Encyclopedia	POSTED	claude-haiku-5-5@claude_code
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Free_content	FAILED	claude-haiku-5-5@claude_code
 # reason: translation did not complete (see run.log for this article)
@@ -20,7 +20,7 @@ https://en.wikipedia.org/wiki/Wiki	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 
 #HEALTH
 https://en.wikipedia.org/wiki/Vaccine	POSTED
-https://en.wikipedia.org/wiki/MMR_vaccine	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/MMR_vaccine	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Smallpox_vaccine	POSTED
 https://en.wikipedia.org/wiki/Influenza_vaccine	POSTED
 https://en.wikipedia.org/wiki/Influenza	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
@@ -268,7 +268,7 @@ https://en.wikipedia.org/wiki/Free_will	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Logic	POSTED
 https://en.wikipedia.org/wiki/Materialism	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Reality	POSTED
-https://en.wikipedia.org/wiki/Truth	DONE
+https://en.wikipedia.org/wiki/Truth	POSTED
 https://en.wikipedia.org/wiki/Monotheism	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Polytheism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Soul	FAILED	gpt-6-luna@codex
@@ -302,7 +302,7 @@ https://en.wikipedia.org/wiki/World_Bank	DONE	gpt-6-luna@codex	review=gpt-6-luna
 https://en.wikipedia.org/wiki/World_Trade_Organization	DONE	opencode/space-bunny-free@opencode_go
 https://en.wikipedia.org/wiki/Military	POSTED
 # engine: provider=opencode_go, model=opencode-go/qwen3.8-flash (wiki-translation-harness); first translation, no prior sqwiki article
-https://en.wikipedia.org/wiki/Peace	DONE
+https://en.wikipedia.org/wiki/Peace	POSTED
 # engine: provider=opencode_go, model=opencode-go/deepseek-v4.1-flash (completed here after opencode-go/qwen3.8-flash repeatedly timed out); sqwiki already has "Paqja" - fresh rewrite, not a first translation
 https://en.wikipedia.org/wiki/War	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Civil_war	DONE
@@ -343,7 +343,7 @@ https://en.wikipedia.org/wiki/Israel	DONE	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Association_football	DONE	gpt-6-luna@codex	review=claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Albert_Einstein	POSTED
 https://en.wikipedia.org/wiki/Alexander_the_Great	POSTED
-https://en.wikipedia.org/wiki/Weather	DONE	claude-sonnet-5-5@claude_code
+https://en.wikipedia.org/wiki/Weather	POSTED	claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Portugal	DONE	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Netherlands	POSTED
 https://en.wikipedia.org/wiki/Mexico	FAILED	claude-sonnet-5-5@claude_code
@@ -425,7 +425,7 @@ https://en.wikipedia.org/wiki/Danube	POSTED
 https://en.wikipedia.org/wiki/Mediterranean_Sea	DONE
 https://en.wikipedia.org/wiki/Abbasid_Caliphate	POSTED
 https://en.wikipedia.org/wiki/Age_of_Enlightenment	POSTED
-https://en.wikipedia.org/wiki/Culture	DONE	gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Culture	POSTED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Colosseum	POSTED
 https://en.wikipedia.org/wiki/Film	DONE	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Planet	DONE
@@ -505,9 +505,9 @@ https://en.wikipedia.org/wiki/OPEC	POSTED
 https://en.wikipedia.org/wiki/United_Nations	POSTED
 https://en.wikipedia.org/wiki/International_Monetary_Fund	DONE 	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/World_Health_Organization	POSTED
-https://en.wikipedia.org/wiki/Terrorism	FAILED	claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Terrorism	POSTED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Capital_punishment	FAILED	claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Discrimination	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Discrimination	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Racism	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Feminism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Globalization	POSTED
@@ -568,7 +568,7 @@ https://en.wikipedia.org/wiki/Pottery	DONE	gpt-6-luna@codex	review=gpt-6-luna@co
 https://en.wikipedia.org/wiki/Angkor Wat	POSTED
 https://en.wikipedia.org/wiki/Three Gorges Dam	POSTED
 https://en.wikipedia.org/wiki/Jesus Christ	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Tin	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Tin	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Science	POSTED
 https://en.wikipedia.org/wiki/Africa	POSTED
 https://en.wikipedia.org/wiki/God	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
@@ -752,7 +752,7 @@ https://en.wikipedia.org/wiki/Yangtze	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Yellow_River	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Alps	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Alps	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Andes	POSTED
 https://en.wikipedia.org/wiki/Himalayas	POSTED
 https://en.wikipedia.org/wiki/Mount_Kilimanjaro	POSTED
@@ -765,19 +765,20 @@ https://en.wikipedia.org/wiki/Adriatic Sea	POSTED
 
 # Vital articles: Technology (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Technology	POSTED
-https://en.wikipedia.org/wiki/Biotechnology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Clothing	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Engineering	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Metallurgy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Nanotechnology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Communication	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Biotechnology	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Clothing	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Engineering	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Metallurgy	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Nanotechnology	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Communication	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Information	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Journalism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Library	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Printing	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Telephone	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Electronics	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Computer	CLAIMED	pop-os:335073:codex	2026-12-19T19:43:04.840189+01:00
+https://en.wikipedia.org/wiki/Journalism	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Library	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Printing	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Telephone	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Electronics	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Computer	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Information_technology
 https://en.wikipedia.org/wiki/Internet
 https://en.wikipedia.org/wiki/Operating_system
