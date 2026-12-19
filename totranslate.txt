@@ -24,7 +24,7 @@ https://en.wikipedia.org/wiki/MMR_vaccine	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Smallpox_vaccine	POSTED
 https://en.wikipedia.org/wiki/Influenza_vaccine	POSTED
 https://en.wikipedia.org/wiki/Influenza	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Common_cold	CLAIMED	pop-os:8959:codex	2026-12-18T23:46:18.820834+01:00
+https://en.wikipedia.org/wiki/Common_cold	CLAIMED	pop-os:335073:codex	2026-12-19T12:19:09.663826+01:00
 https://en.wikipedia.org/wiki/Coronary_artery_disease	POSTED
 https://en.wikipedia.org/wiki/Gingivitis	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Headache	POSTED
@@ -844,23 +844,23 @@ https://en.wikipedia.org/wiki/Giuseppe_Schir%C3%B2_Di_Maggio	DONE
 https://en.wikipedia.org/wiki/M%C3%B4nica_Kabregu	DONE
 # reason: already exists as sq:Mónica Kabregú (Wikidata Q42389750 sitelink) -- not translated here
 https://en.wikipedia.org/wiki/Salvatore_Frega	POSTED
-https://it.wikipedia.org/wiki/Francesco_Cuccia	DONE
+https://it.wikipedia.org/wiki/Francesco_Cuccia	POSTED
 https://it.wikipedia.org/wiki/Frascineto	DONE
 https://it.wikipedia.org/wiki/Lungro	POSTED
 https://it.wikipedia.org/wiki/Barile	POSTED
 https://it.wikipedia.org/wiki/San_Paolo_Albanese	POSTED
 https://it.wikipedia.org/wiki/San_Costantino_Albanese	POSTED
 https://it.wikipedia.org/wiki/Falconara_Albanese	DONE
-https://it.wikipedia.org/wiki/Castroregio	DONE
+https://it.wikipedia.org/wiki/Castroregio	POSTED
 https://it.wikipedia.org/wiki/Plataci	POSTED
 https://it.wikipedia.org/wiki/Greci_(Italia)	POSTED
 https://it.wikipedia.org/wiki/Acquaformosa	DONE
 # reason: already exists as sq:Firmoza -- a fresh rewrite draft was produced and is saved at output/Acquaformosa.wiki/.report.md for comparison, but was never merged into the live article
 https://it.wikipedia.org/wiki/San_Basile	DONE
-https://it.wikipedia.org/wiki/Bronte	DONE
+https://it.wikipedia.org/wiki/Bronte	POSTED
 https://it.wikipedia.org/wiki/Biancavilla	POSTED
-https://it.wikipedia.org/wiki/Rionero_in_Vulture	DONE
-https://it.wikipedia.org/wiki/Sant%27Angelo_Muxaro	DONE
+https://it.wikipedia.org/wiki/Rionero_in_Vulture	POSTED
+https://it.wikipedia.org/wiki/Sant%27Angelo_Muxaro	POSTED
 https://it.wikipedia.org/wiki/Caraffa_di_Catanzaro	POSTED
 https://it.wikipedia.org/wiki/Cerzeto	DONE
 https://it.wikipedia.org/wiki/La_Nazione_Albanese	DONE
