@@ -780,7 +780,7 @@ https://en.wikipedia.org/wiki/Electronics	POSTED	gpt-6-luna@codex	review=gpt-6-l
 https://en.wikipedia.org/wiki/Computer	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Information_technology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Internet	CLAIMED	pop-os:335073:codex	2026-12-19T21:42:15.741769+01:00
+https://en.wikipedia.org/wiki/Internet	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Operating_system
 https://en.wikipedia.org/wiki/Programming_language
 https://en.wikipedia.org/wiki/Software
