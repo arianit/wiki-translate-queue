@@ -786,7 +786,7 @@ https://en.wikipedia.org/wiki/Programming_language	CLAIMED	pop-os:335073:codex	2
 https://en.wikipedia.org/wiki/Software	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Renewable_energy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Electricity	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Fossil_fuel	CLAIMED	pop-os:335073:codex	2026-12-20T00:13:01.434749+01:00
+https://en.wikipedia.org/wiki/Fossil_fuel	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Fire
 https://en.wikipedia.org/wiki/Glass
 https://en.wikipedia.org/wiki/Paper
