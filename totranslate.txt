@@ -775,7 +775,7 @@ https://en.wikipedia.org/wiki/Information	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Journalism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Library	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Printing	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Telephone
+https://en.wikipedia.org/wiki/Telephone	CLAIMED	pop-os:335073:codex	2026-12-19T19:16:46.444446+01:00
 https://en.wikipedia.org/wiki/Electronics
 https://en.wikipedia.org/wiki/Computer
 https://en.wikipedia.org/wiki/Information_technology
