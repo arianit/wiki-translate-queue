@@ -812,7 +812,7 @@ https://en.wikipedia.org/wiki/Fashion	DONE	gpt-6-luna@codex	review=gpt-6-luna@co
 https://en.wikipedia.org/wiki/Theatre	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Calligraphy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Arch
+https://en.wikipedia.org/wiki/Arch	CLAIMED	pop-os:1137185:codex	2026-12-20T23:26:15.064896+01:00
 https://en.wikipedia.org/wiki/Bridge
 https://en.wikipedia.org/wiki/Canal
 https://en.wikipedia.org/wiki/Dam
