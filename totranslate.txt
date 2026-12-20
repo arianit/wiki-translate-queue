@@ -795,7 +795,7 @@ https://en.wikipedia.org/wiki/Wood	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Transport	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Aircraft	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Bicycle	CLAIMED	pop-os:1039114:codex	2026-12-20T14:44:11.847603+01:00
+https://en.wikipedia.org/wiki/Bicycle	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Car
 https://en.wikipedia.org/wiki/Submarine
 https://en.wikipedia.org/wiki/Ship
