@@ -802,7 +802,8 @@ https://en.wikipedia.org/wiki/Ship	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Train	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Weapon	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Tank	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Explosive	CLAIMED	pop-os:1137185:codex	2026-12-20T21:44:58.604489+01:00
+https://en.wikipedia.org/wiki/Explosive	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 
 # Vital articles: The arts and recreation (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Art	POSTED
