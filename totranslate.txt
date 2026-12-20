@@ -782,7 +782,7 @@ https://en.wikipedia.org/wiki/Computer	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Information_technology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Internet	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Operating_system	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Programming_language	CLAIMED	pop-os:335073:codex	2026-12-19T22:55:15.902473+01:00
+https://en.wikipedia.org/wiki/Programming_language	CLAIMED	pop-os:1039114:codex	2026-12-20T14:44:04.981386+01:00
 https://en.wikipedia.org/wiki/Software	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Renewable_energy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Electricity	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
