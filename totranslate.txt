@@ -797,7 +797,7 @@ https://en.wikipedia.org/wiki/Transport	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Aircraft	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Bicycle	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Car	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Submarine	CLAIMED	pop-os:1137185:codex	2026-12-20T19:19:18.470005+01:00
+https://en.wikipedia.org/wiki/Submarine	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Ship
 https://en.wikipedia.org/wiki/Train
 https://en.wikipedia.org/wiki/Weapon
