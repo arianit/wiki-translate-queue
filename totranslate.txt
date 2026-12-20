@@ -799,7 +799,7 @@ https://en.wikipedia.org/wiki/Bicycle	DONE	gpt-6-luna@codex	review=gpt-6-luna@co
 https://en.wikipedia.org/wiki/Car	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Submarine	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Ship	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Train	CLAIMED	pop-os:1137185:codex	2026-12-20T20:43:09.755289+01:00
+https://en.wikipedia.org/wiki/Train	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Weapon
 https://en.wikipedia.org/wiki/Tank
 https://en.wikipedia.org/wiki/Explosive
