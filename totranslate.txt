@@ -791,7 +791,7 @@ https://en.wikipedia.org/wiki/Fire	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Glass	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Paper	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Plastic	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Wood
+https://en.wikipedia.org/wiki/Wood	CLAIMED	pop-os:335073:codex	2026-12-20T02:33:26.144473+01:00
 https://en.wikipedia.org/wiki/Transport
 https://en.wikipedia.org/wiki/Aircraft
 https://en.wikipedia.org/wiki/Bicycle
