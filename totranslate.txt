@@ -801,7 +801,7 @@ https://en.wikipedia.org/wiki/Submarine	DONE	gpt-6-luna@codex	review=gpt-6-luna@
 https://en.wikipedia.org/wiki/Ship	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Train	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Weapon	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Tank	CLAIMED	pop-os:1137185:codex	2026-12-20T21:10:42.909810+01:00
+https://en.wikipedia.org/wiki/Tank	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Explosive
 
 # Vital articles: The arts and recreation (List of articles every Wikipedia should have)
