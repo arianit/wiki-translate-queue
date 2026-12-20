@@ -807,7 +807,7 @@ https://en.wikipedia.org/wiki/Explosive	FAILED	gpt-6-luna@codex
 
 # Vital articles: The arts and recreation (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Art	POSTED
-https://en.wikipedia.org/wiki/Dance
+https://en.wikipedia.org/wiki/Dance	CLAIMED	pop-os:1137185:codex	2026-12-20T21:54:25.932133+01:00
 https://en.wikipedia.org/wiki/Fashion
 https://en.wikipedia.org/wiki/Theatre
 https://en.wikipedia.org/wiki/Calligraphy
