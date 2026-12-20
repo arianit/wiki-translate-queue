@@ -809,7 +809,7 @@ https://en.wikipedia.org/wiki/Explosive	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Art	POSTED
 https://en.wikipedia.org/wiki/Dance	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Fashion	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Theatre
+https://en.wikipedia.org/wiki/Theatre	CLAIMED	pop-os:1137185:codex	2026-12-20T22:52:13.388284+01:00
 https://en.wikipedia.org/wiki/Calligraphy
 https://en.wikipedia.org/wiki/Arch
 https://en.wikipedia.org/wiki/Bridge
