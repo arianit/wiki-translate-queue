@@ -796,7 +796,7 @@ https://en.wikipedia.org/wiki/Transport	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Aircraft	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Bicycle	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Car	CLAIMED	pop-os:1109733:codex	2026-12-20T15:47:40.367362+01:00
+https://en.wikipedia.org/wiki/Car	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Submarine
 https://en.wikipedia.org/wiki/Ship
 https://en.wikipedia.org/wiki/Train
@@ -820,7 +820,7 @@ https://en.wikipedia.org/wiki/Pyramid
 https://en.wikipedia.org/wiki/Tower
 https://en.wikipedia.org/wiki/Radio
 https://en.wikipedia.org/wiki/Television
-https://en.wikipedia.org/wiki/Music	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Music	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Song
 https://en.wikipedia.org/wiki/Game
 https://en.wikipedia.org/wiki/Gambling
@@ -828,6 +828,9 @@ https://en.wikipedia.org/wiki/Martial_arts
 https://en.wikipedia.org/wiki/Olympic_Games
 https://en.wikipedia.org/wiki/Sport
 https://en.wikipedia.org/wiki/Toy
+
+
+
 
 
 # Added 2026-09-10 from the Wiki Loves ARBERESHE Worklist
@@ -931,6 +934,11 @@ https://it.wikipedia.org/wiki/Chiesa_di_Maria_Santissima_Assunta_(Palazzo_Adrian
 https://it.wikipedia.org/wiki/Chiesa_di_Maria_Santissima_del_Lume_(Palazzo_Adriano)	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://it.wikipedia.org/wiki/Chiesa_di_San_Niccol%C3%B2_dei_Greci	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://it.wikipedia.org/wiki/San_Benedetto_Ullano	DONE	 opencode-go/deepseek-v4.1-flash@opencode_go	review=gpt-6-luna@codex
+
+
+
+
+
 
 #FOOTBALL
 https://en.wikipedia.org/wiki/FIFA
