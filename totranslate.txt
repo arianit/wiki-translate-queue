@@ -828,7 +828,7 @@ https://en.wikipedia.org/wiki/Game	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Gambling	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Martial_arts	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Olympic_Games	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Sport
+https://en.wikipedia.org/wiki/Sport	CLAIMED	pop-os:1672786:codex	2026-12-21T21:29:51.055356+01:00
 https://en.wikipedia.org/wiki/Toy
 
 
