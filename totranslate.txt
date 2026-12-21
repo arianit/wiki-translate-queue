@@ -124,7 +124,7 @@ https://en.wikipedia.org/wiki/Comet	POSTED
 https://en.wikipedia.org/wiki/Galaxy	POSTED
 https://en.wikipedia.org/wiki/Moon	POSTED
 https://en.wikipedia.org/wiki/Solar_System	FAILED	gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Spaceflight	CLAIMED	pop-os:1137185:codex	2026-12-20T22:20:12.442683+01:00
+https://en.wikipedia.org/wiki/Spaceflight	CLAIMED	pop-os:1672786:codex	2026-12-21T18:53:19.249753+01:00
 https://en.wikipedia.org/wiki/Star	POSTED
 https://en.wikipedia.org/wiki/Universe	POSTED
 https://en.wikipedia.org/wiki/Botany	POSTED
