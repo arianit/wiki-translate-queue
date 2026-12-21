@@ -813,7 +813,7 @@ https://en.wikipedia.org/wiki/Theatre	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Calligraphy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Arch	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Bridge	CLAIMED	pop-os:1137185:codex	2026-12-21T00:08:20.062735+01:00
+https://en.wikipedia.org/wiki/Bridge	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Canal
 https://en.wikipedia.org/wiki/Dam
 https://en.wikipedia.org/wiki/Dome
