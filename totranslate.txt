@@ -110,7 +110,7 @@ https://en.wikipedia.org/wiki/Smallpox	POSTED
 https://en.wikipedia.org/wiki/Circulatory_system	POSTED
 https://en.wikipedia.org/wiki/Endocrine_system	POSTED
 https://en.wikipedia.org/wiki/Human_digestive_system	POSTED
-https://en.wikipedia.org/wiki/Muscle		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Muscle	CLAIMED	pop-os:1672786:codex	2026-12-21T22:33:55.156551+01:00
 https://en.wikipedia.org/wiki/Nervous_system	POSTED
 https://en.wikipedia.org/wiki/Reproductive_system	POSTED
 https://en.wikipedia.org/wiki/Skeleton	POSTED
