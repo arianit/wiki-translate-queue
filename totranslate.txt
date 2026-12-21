@@ -814,7 +814,7 @@ https://en.wikipedia.org/wiki/Theatre	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Calligraphy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Arch	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Bridge	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Canal
+https://en.wikipedia.org/wiki/Canal	CLAIMED	pop-os:1137185:codex	2026-12-21T01:46:32.506689+01:00
 https://en.wikipedia.org/wiki/Dam
 https://en.wikipedia.org/wiki/Dome
 https://en.wikipedia.org/wiki/House
