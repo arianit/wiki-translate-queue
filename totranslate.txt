@@ -943,7 +943,7 @@ https://it.wikipedia.org/wiki/San_Benedetto_Ullano	DONE	 opencode-go/deepseek-v4
 
 
 #FOOTBALL
-https://en.wikipedia.org/wiki/FIFA
+https://en.wikipedia.org/wiki/FIFA	CLAIMED	pop-os:1672786:codex	2026-12-21T21:59:23.157320+01:00
 https://en.wikipedia.org/wiki/UEFA
 https://en.wikipedia.org/wiki/Association_football
 https://en.wikipedia.org/wiki/FIFA_World_Cup
