@@ -820,7 +820,7 @@ https://en.wikipedia.org/wiki/Dome	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/House	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Pyramid	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Tower	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Radio
+https://en.wikipedia.org/wiki/Radio	CLAIMED	pop-os:1137185:codex	2026-12-21T03:45:13.963325+01:00
 https://en.wikipedia.org/wiki/Television
 https://en.wikipedia.org/wiki/Music	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Song
