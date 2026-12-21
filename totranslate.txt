@@ -817,7 +817,7 @@ https://en.wikipedia.org/wiki/Bridge	DONE	gpt-6-luna@codex	review=gpt-6-luna@cod
 https://en.wikipedia.org/wiki/Canal	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Dam	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Dome	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/House
+https://en.wikipedia.org/wiki/House	CLAIMED	pop-os:1137185:codex	2026-12-21T03:12:49.701460+01:00
 https://en.wikipedia.org/wiki/Pyramid
 https://en.wikipedia.org/wiki/Tower
 https://en.wikipedia.org/wiki/Radio
