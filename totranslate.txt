@@ -280,7 +280,7 @@ https://en.wikipedia.org/wiki/Monotheism	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Polytheism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Soul	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Jainism		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Jainism	CLAIMED	pop-os:14651:codex	2026-12-22T23:21:12.159850+01:00
 https://en.wikipedia.org/wiki/Judaism	PENDING
 https://en.wikipedia.org/wiki/Behavior	DONE
 https://en.wikipedia.org/wiki/Mind	DONE
