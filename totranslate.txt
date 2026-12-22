@@ -191,7 +191,7 @@ https://en.wikipedia.org/wiki/Arithmetic	DONE	gpt-6-luna@codex	review=gpt-6-luna
 https://en.wikipedia.org/wiki/Algebra	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Geometry	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Mathematical_analysis		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Mathematical_analysis	CLAIMED	pop-os:14651:codex	2026-12-22T18:47:39.440373+01:00
 
 
 
