@@ -144,7 +144,8 @@ https://en.wikipedia.org/wiki/Archaea	DONE	gpt-6-luna@codex	review=gpt-6-luna@co
 https://en.wikipedia.org/wiki/Bacteria	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Fungus	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Plant	POSTED
-https://en.wikipedia.org/wiki/Protist	CLAIMED	pop-os:1672786:codex	2026-12-22T03:23:12.239495+01:00
+https://en.wikipedia.org/wiki/Protist	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Anatomy	POSTED
 https://en.wikipedia.org/wiki/Cell_(biology)	POSTED
 https://en.wikipedia.org/wiki/Inorganic_chemistry	POSTED
