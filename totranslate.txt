@@ -216,7 +216,7 @@ https://en.wikipedia.org/wiki/Ashoka	DONE	gpt-6-luna@codex	review=gpt-6-luna@cod
 https://en.wikipedia.org/wiki/Otto_von_Bismarck	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Winston_Churchill	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Cyrus_the_Great	POSTED
-https://en.wikipedia.org/wiki/Rosa_Luxemburg		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Rosa_Luxemburg	CLAIMED	pop-os:14651:codex	2026-12-22T19:21:14.209810+01:00
 https://en.wikipedia.org/wiki/Nelson_Mandela	POSTED
 https://en.wikipedia.org/wiki/Mao_Zedong	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Jawaharlal_Nehru	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
