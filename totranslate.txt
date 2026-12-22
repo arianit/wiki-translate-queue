@@ -276,7 +276,7 @@ https://en.wikipedia.org/wiki/Logic	POSTED
 https://en.wikipedia.org/wiki/Materialism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Reality	POSTED
 https://en.wikipedia.org/wiki/Truth	POSTED
-https://en.wikipedia.org/wiki/Monotheism		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Monotheism	CLAIMED	pop-os:14651:codex	2026-12-22T22:13:22.172896+01:00
 https://en.wikipedia.org/wiki/Polytheism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Soul		gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Jainism		gpt-6-luna@codex
