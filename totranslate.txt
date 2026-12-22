@@ -269,7 +269,7 @@ https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Zheng_He	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Dialectic	POSTED
-https://en.wikipedia.org/wiki/Epistemology	CLAIMED	pop-os:14651:codex	2026-12-22T21:05:14.508717+01:00
+https://en.wikipedia.org/wiki/Epistemology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Free_will		gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Logic	POSTED
 https://en.wikipedia.org/wiki/Materialism		gpt-6-luna@codex
