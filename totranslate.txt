@@ -185,7 +185,7 @@ https://en.wikipedia.org/wiki/Velocity	POSTED
 https://en.wikipedia.org/wiki/Temperature	POSTED
 https://en.wikipedia.org/wiki/Time	POSTED
 https://en.wikipedia.org/wiki/Thermodynamics	POSTED
-https://en.wikipedia.org/wiki/Vacuum		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Vacuum	CLAIMED	pop-os:1672786:codex	2026-12-22T04:45:38.023116+01:00
 https://en.wikipedia.org/wiki/Mathematics	POSTED
 https://en.wikipedia.org/wiki/Arithmetic		claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Algebra		claude-haiku-5-5@claude_code
