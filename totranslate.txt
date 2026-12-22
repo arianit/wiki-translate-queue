@@ -265,7 +265,7 @@ https://en.wikipedia.org/wiki/Rabindranath_Tagore	POSTED
 https://en.wikipedia.org/wiki/Virgil	POSTED
 https://en.wikipedia.org/wiki/Jacques_Cartier	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/James_Cook	POSTED
-https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s	CLAIMED	pop-os:14651:codex	2026-12-22T20:20:07.404381+01:00
 https://en.wikipedia.org/wiki/Zheng_He		gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Dialectic	POSTED
 https://en.wikipedia.org/wiki/Epistemology		gpt-6-luna@codex
