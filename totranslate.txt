@@ -226,7 +226,7 @@ https://en.wikipedia.org/wiki/Sun_Yat-sen	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Timur	POSTED
 https://en.wikipedia.org/wiki/Tim_Berners-Lee	DONE
 https://en.wikipedia.org/wiki/Brahmagupta	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Henry_Ford\tDONE		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Henry_Ford\tDONE	CLAIMED	pop-os:14651:codex	2026-12-22T20:04:49.967900+01:00
 https://en.wikipedia.org/wiki/Galen	POSTED
 https://en.wikipedia.org/wiki/David_Hilbert	POSTED
 https://en.wikipedia.org/wiki/James_Prescott_Joule	POSTED
