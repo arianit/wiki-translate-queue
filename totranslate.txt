@@ -267,7 +267,7 @@ https://en.wikipedia.org/wiki/Jacques_Cartier	DONE	gpt-6-luna@codex	review=gpt-6
 https://en.wikipedia.org/wiki/James_Cook	POSTED
 https://en.wikipedia.org/wiki/Hern%C3%A1n_Cort%C3%A9s	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Zheng_He		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Zheng_He	CLAIMED	pop-os:14651:codex	2026-12-22T20:36:27.760939+01:00
 https://en.wikipedia.org/wiki/Dialectic	POSTED
 https://en.wikipedia.org/wiki/Epistemology		gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Free_will		gpt-6-luna@codex
