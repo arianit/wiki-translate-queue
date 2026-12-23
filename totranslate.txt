@@ -138,7 +138,7 @@ https://en.wikipedia.org/wiki/Reproduction	POSTED
 https://en.wikipedia.org/wiki/Biological_sex	POSTED
 https://en.wikipedia.org/wiki/Organism	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Animal	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Algae	CLAIMED	pop-os:14651:codex	2026-12-22T18:46:58.008252+01:00
+https://en.wikipedia.org/wiki/Algae	CLAIMED	pop-os:913942:codex	2026-12-23T22:11:37.601116+01:00
 https://en.wikipedia.org/wiki/Archaea	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Bacteria	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
