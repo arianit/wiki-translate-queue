@@ -395,7 +395,7 @@ https://en.wikipedia.org/wiki/London	DONE	gpt-6-luna@codex	review=gpt-6-luna@cod
 https://en.wikipedia.org/wiki/Algeria	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Hong_Kong	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Periodic_table	POSTED
-https://en.wikipedia.org/wiki/Muhammad		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Muhammad	CLAIMED	pop-os:913942:codex	2026-12-23T22:25:04.277789+01:00
 https://en.wikipedia.org/wiki/Poland	DONE	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Mahatma_Gandhi		claude-haiku-5-5@claude_code
 		claude-haiku-5-5@claude_code
