@@ -387,7 +387,7 @@ https://en.wikipedia.org/wiki/Egypt	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/The_Holocaust	DONE	claude-sonnet-5-5@claude_code	review=claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Italy	POSTED
 https://en.wikipedia.org/wiki/American_Civil_War	DONE	claude-sonnet-5-5@claude_code	review=claude-sonnet-5-5@claude_code
-https://en.wikipedia.org/wiki/Jesus		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Jesus	CLAIMED	pop-os:913942:codex	2026-12-23T22:12:36.478216+01:00
 https://en.wikipedia.org/wiki/Saudi_Arabia	DONE	codex@codex	repaired=assembly+review
 	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/London	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
