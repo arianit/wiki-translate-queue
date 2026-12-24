@@ -539,7 +539,7 @@ https://en.wikipedia.org/wiki/Bengali_language	DONE	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Chinese_language	POSTED
 https://en.wikipedia.org/wiki/French_language	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/German_language	POSTED
-https://en.wikipedia.org/wiki/Greek_language		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Greek_language	CLAIMED	pop-os:6230:codex	2026-12-25T00:03:38.505561+01:00
 https://en.wikipedia.org/wiki/Hebrew_language	POSTED
 https://en.wikipedia.org/wiki/Hindustani_language	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Korean_language	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
