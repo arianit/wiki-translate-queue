@@ -508,7 +508,7 @@ https://en.wikipedia.org/wiki/State_(polity)	POSTED
 https://en.wikipedia.org/wiki/Economics	CLAIMED	pop-os:11643:codex	2026-12-24T22:13:01.954146+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Euro	POSTED
-https://en.wikipedia.org/wiki/United_States_dollar		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/United_States_dollar	CLAIMED	pop-os:11643:codex	2026-12-24T22:13:10.423438+01:00
 
 https://en.wikipedia.org/wiki/Industry_(manufacturing)	DONE	 claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Money	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
