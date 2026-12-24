@@ -420,7 +420,7 @@ https://en.wikipedia.org/wiki/Mexico_City	POSTED
 https://en.wikipedia.org/wiki/Stanley_Kubrick	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Frida_Kahlo	POSTED
 https://en.wikipedia.org/wiki/Nigeria	POSTED	gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Christopher_Columbus	CLAIMED	pop-os:1037219:codex	2026-12-24T19:23:30.013790+01:00
+https://en.wikipedia.org/wiki/Christopher_Columbus	CLAIMED	pop-os:6230:codex	2026-12-24T23:01:54.788227+01:00
 https://en.wikipedia.org/wiki/Mount_Everest	POSTED
 # reason: opencode_go 5-hour usage limit hit mid-article; fallback model claude-sonnet-5-5 is not a valid opencode model id
 https://en.wikipedia.org/wiki/Fyodor_Dostoevsky	DONE	codex@codex	repaired=assembly+review
