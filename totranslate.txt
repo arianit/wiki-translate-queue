@@ -397,7 +397,7 @@ https://en.wikipedia.org/wiki/Hong_Kong	DONE	claude-haiku-5-5@claude_code	review
 https://en.wikipedia.org/wiki/Periodic_table	POSTED
 https://en.wikipedia.org/wiki/Muhammad	CLAIMED	pop-os:986415:codex	2026-12-24T12:29:59.104154+01:00
 https://en.wikipedia.org/wiki/Poland	DONE	gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Mahatma_Gandhi		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Mahatma_Gandhi	CLAIMED	pop-os:1037219:codex	2026-12-24T17:58:20.872145+01:00
 		claude-haiku-5-5@claude_code
 # reason: min() iterable argument is empty
 https://en.wikipedia.org/wiki/Bangladesh		gpt-6-luna@codex
