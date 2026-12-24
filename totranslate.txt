@@ -505,7 +505,7 @@ https://en.wikipedia.org/wiki/Nationalism	POSTED
 https://en.wikipedia.org/wiki/Socialism	POSTED
 https://en.wikipedia.org/wiki/State_(polity)	POSTED
 
-https://en.wikipedia.org/wiki/Economics		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Economics	CLAIMED	pop-os:11643:codex	2026-12-24T22:13:01.954146+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Euro	POSTED
 https://en.wikipedia.org/wiki/United_States_dollar		gpt-6-luna@codex
