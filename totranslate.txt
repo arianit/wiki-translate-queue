@@ -524,7 +524,7 @@ https://en.wikipedia.org/wiki/United_Nations	POSTED
 https://en.wikipedia.org/wiki/International_Monetary_Fund	DONE 	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/World_Health_Organization	POSTED
 https://en.wikipedia.org/wiki/Terrorism	POSTED	claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Capital_punishment		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Capital_punishment	CLAIMED	pop-os:6230:codex	2026-12-24T23:42:51.286304+01:00
 https://en.wikipedia.org/wiki/Discrimination	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Racism	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Feminism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
