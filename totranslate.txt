@@ -155,7 +155,7 @@ https://en.wikipedia.org/wiki/Chemical_element	POSTED
 https://en.wikipedia.org/wiki/Organic_chemistry	POSTED
 https://en.wikipedia.org/wiki/Molecule	POSTED
 https://en.wikipedia.org/wiki/Analytical_chemistry	CLAIMED	pop-os:11643:codex	2026-12-24T22:12:22.015321+01:00
-https://en.wikipedia.org/wiki/Physical_chemistry	CLAIMED	pop-os:1068085:codex	2026-12-24T18:48:18.569002+01:00
+https://en.wikipedia.org/wiki/Physical_chemistry	CLAIMED	pop-os:11643:codex	2026-12-24T22:12:28.487592+01:00
 https://en.wikipedia.org/wiki/Climate	POSTED
 https://en.wikipedia.org/wiki/Water_cycle	POSTED
 https://en.wikipedia.org/wiki/El_Ni%C3%B1o	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
