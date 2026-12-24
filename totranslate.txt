@@ -466,7 +466,8 @@ https://en.wikipedia.org/wiki/Fundamentalism	POSTED
 https://en.wikipedia.org/wiki/Mythology	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Reincarnation	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Religion	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Buddhism	CLAIMED	pop-os:6230:codex	2026-12-24T20:36:20.554240+01:00
+https://en.wikipedia.org/wiki/Buddhism	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Catholic_Church	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
