@@ -125,7 +125,7 @@ https://en.wikipedia.org/wiki/Galaxy	POSTED
 https://en.wikipedia.org/wiki/Moon	POSTED
 https://en.wikipedia.org/wiki/Solar_System	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Spaceflight	CLAIMED	pop-os:913942:codex	2026-12-23T22:11:29.802809+01:00
+https://en.wikipedia.org/wiki/Spaceflight	CLAIMED	pop-os:986415:codex	2026-12-24T12:28:47.379899+01:00
 https://en.wikipedia.org/wiki/Star	POSTED
 https://en.wikipedia.org/wiki/Universe	POSTED
 https://en.wikipedia.org/wiki/Botany	POSTED
