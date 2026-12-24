@@ -545,7 +545,7 @@ https://en.wikipedia.org/wiki/Hindustani_language	DONE	gpt-6-luna@codex	review=g
 https://en.wikipedia.org/wiki/Korean_language	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Japanese_language	POSTED
 https://en.wikipedia.org/wiki/Latin	POSTED
-https://en.wikipedia.org/wiki/Persian_language		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Persian_language	CLAIMED	pop-os:6230:codex	2026-12-25T00:14:33.359373+01:00
 
 https://en.wikipedia.org/wiki/Portuguese_language	DONE 	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Russian_language		gpt-6-luna@codex
