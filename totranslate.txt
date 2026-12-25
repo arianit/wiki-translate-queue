@@ -323,7 +323,7 @@ https://en.wikipedia.org/wiki/United_States	DONE	gpt-6-luna@codex	review=gpt-6-l
 https://en.wikipedia.org/wiki/Michael_Jackson	DONE	opencode-go/deepseek-v4.1-flash@opencode_go
 https://en.wikipedia.org/wiki/Argentina	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Iliad	DONE
+https://en.wikipedia.org/wiki/Iliad	POSTED
 https://en.wikipedia.org/wiki/Homer	POSTED
 https://en.wikipedia.org/wiki/World_War_II	DONE
 https://en.wikipedia.org/wiki/United_Kingdom	DONE	opencode-go/deepseek-v4.1-flash@opencode_go
@@ -471,7 +471,7 @@ https://en.wikipedia.org/wiki/Buddhism	FAILED	gpt-6-luna@codex
 	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Catholic_Church	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Protestantism	FAILED	gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Protestantism	POSTED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Hinduism	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
@@ -569,7 +569,8 @@ https://en.wikipedia.org/wiki/Greek_alphabet	DONE	gpt-6-luna@codex	review=gpt-6-
 https://en.wikipedia.org/wiki/Latin_script	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Literacy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Translation	POSTED
-https://en.wikipedia.org/wiki/Literature	CLAIMED	pop-os:6230:codex	2026-12-25T14:18:55.091815+01:00
+https://en.wikipedia.org/wiki/Literature	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Prose	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/The_Art_of_War	POSTED
 https://en.wikpedia.org/wiki/Fiction		claude-haiku-5-5@claude_code
