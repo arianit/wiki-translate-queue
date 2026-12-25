@@ -567,7 +567,7 @@ https://en.wikipedia.org/wiki/Cyrillic_script	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Greek_alphabet	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 		gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Latin_script	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Literacy		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Literacy	CLAIMED	pop-os:6230:codex	2026-12-25T13:41:38.487546+01:00
 https://en.wikipedia.org/wiki/Translation	POSTED
 https://en.wikipedia.org/wiki/Literature		gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Prose	POSTED	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
