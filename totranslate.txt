@@ -626,7 +626,7 @@ https://en.wikipedia.org/wiki/Tang_dynasty	DONE	gpt-6-luna@codex	review=gpt-6-lu
 	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Aztecs	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Crusades	POSTED
-https://en.wikipedia.org/wiki/Inca_Empire	CLAIMED	pop-os:896922:codex	2026-12-25T22:33:02.746052+01:00
+https://en.wikipedia.org/wiki/Inca_Empire	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 
 https://en.wikipedia.org/wiki/Mali_Empire	POSTED
 https://en.wikipedia.org/wiki/Middle_Ages	POSTED
