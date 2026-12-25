@@ -552,7 +552,7 @@ https://en.wikipedia.org/wiki/Portuguese_language	DONE 	claude-haiku-5-5@claude_
 https://en.wikipedia.org/wiki/Russian_language	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Sanskrit	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Spanish_language	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Swahili		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Swahili	CLAIMED	pop-os:6230:codex	2026-12-25T11:10:31.970941+01:00
 https://en.wikipedia.org/wiki/Turkish_language	POSTED
 https://en.wikipedia.org/wiki/Linguistics	POSTED
 https://en.wikipedia.org/wiki/Grammar	POSTED
