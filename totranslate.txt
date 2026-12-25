@@ -558,7 +558,7 @@ https://en.wikipedia.org/wiki/Linguistics	POSTED
 https://en.wikipedia.org/wiki/Grammar	POSTED
 https://en.wikipedia.org/wiki/Word	POSTED
 https://en.wikipedia.org/wiki/Phoneme	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Syllable		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Syllable	CLAIMED	pop-os:6230:codex	2026-12-25T11:30:45.111717+01:00
 https://en.wikipedia.org/wiki/Writing_system	POSTED
 https://en.wikipedia.org/wiki/Arabic_script		claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Chinese_characters	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
