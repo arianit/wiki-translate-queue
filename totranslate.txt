@@ -619,7 +619,7 @@ https://en.wikipedia.org/wiki/Iron_Age	POSTED	claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Maya_civilization	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 
 https://en.wikipedia.org/wiki/Mesopotamia	POSTED
-https://en.wikipedia.org/wiki/Prehistory	CLAIMED	pop-os:1672786:codex	2026-12-21T18:54:30.996040+01:00
+https://en.wikipedia.org/wiki/Prehistory	CLAIMED	pop-os:896922:codex	2026-12-25T21:42:28.671716+01:00
 https://en.wikipedia.org/wiki/Sumer	POSTED
 https://en.wikipedia.org/wiki/Stone_Age	POSTED
 https://en.wikipedia.org/wiki/Tang_dynasty		claude-haiku-5-5@claude_code
