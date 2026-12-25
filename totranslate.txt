@@ -168,7 +168,7 @@ https://en.wikipedia.org/wiki/Atom	POSTED
 https://en.wikipedia.org/wiki/Energy	POSTED
 https://en.wikipedia.org/wiki/Electromagnetic_radiation	DONE	 claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Classical_mechanics	DONE	 claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Force	CLAIMED	pop-os:11643:codex	2026-12-24T22:12:34.713007+01:00
+https://en.wikipedia.org/wiki/Force	CLAIMED	pop-os:6230:codex	2026-12-25T01:22:23.336432+01:00
 https://en.wikipedia.org/wiki/Magnet	CLAIMED	pop-os:11643:codex	2026-12-24T22:12:41.380255+01:00
 https://en.wikipedia.org/wiki/Mass	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Metal	POSTED
