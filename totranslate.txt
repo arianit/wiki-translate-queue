@@ -564,7 +564,7 @@ https://en.wikipedia.org/wiki/Arabic_script	DONE	gpt-6-luna@codex	review=gpt-6-l
 https://en.wikipedia.org/wiki/Chinese_characters	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Cyrillic_script	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Greek_alphabet		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Greek_alphabet	CLAIMED	pop-os:6230:codex	2026-12-25T12:30:35.958891+01:00
 		gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Latin_script		claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Literacy		claude-haiku-5-5@claude_code
