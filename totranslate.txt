@@ -178,7 +178,7 @@ https://en.wikipedia.org/wiki/State_of_matter	DONE	claude-haiku-5-5@claude_code	
 https://en.wikipedia.org/wiki/Quantum_mechanics	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Radioactivity	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/General_relativity	CLAIMED	pop-os:6230:codex	2026-12-25T01:22:36.506744+01:00
+https://en.wikipedia.org/wiki/General_relativity	CLAIMED	pop-os:896922:codex	2026-12-25T19:38:29.353644+01:00
 https://en.wikipedia.org/wiki/Special_relativity	DONE    	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/Semiconductor	POSTED
 https://en.wikipedia.org/wiki/Sound	POSTED
