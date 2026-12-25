@@ -481,7 +481,7 @@ https://en.wikipedia.org/wiki/Sunni_Islam	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Shinto	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Sikhism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Taoism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Zoroastrianism	CLAIMED	pop-os:896922:codex	2026-12-25T19:38:42.976953+01:00
+https://en.wikipedia.org/wiki/Zoroastrianism	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 
 # Vital articles: Social sciences (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Society	POSTED
