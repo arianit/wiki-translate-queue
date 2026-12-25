@@ -601,7 +601,7 @@ https://en.wikipedia.org/wiki/God	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Turkey	POSTED
 https://en.wikipedia.org/wiki/Belgium	POSTED
 https://en.wikipedia.org/wiki/Sweden	POSTED
-https://en.wikipedia.org/wiki/Greece		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Greece	CLAIMED	pop-os:6230:codex	2026-12-25T15:34:42.575193+01:00
 
 https://en.wikipedia.org/wiki/Slovenia	POSTED
 https://en.wikipedia.org/wiki/Croatia	POSTED
