@@ -154,7 +154,7 @@ https://en.wikipedia.org/wiki/Chemical_compound	POSTED
 https://en.wikipedia.org/wiki/Chemical_element	POSTED
 https://en.wikipedia.org/wiki/Organic_chemistry	POSTED
 https://en.wikipedia.org/wiki/Molecule	POSTED
-https://en.wikipedia.org/wiki/Analytical_chemistry	CLAIMED	pop-os:11643:codex	2026-12-24T22:12:22.015321+01:00
+https://en.wikipedia.org/wiki/Analytical_chemistry	CLAIMED	pop-os:6230:codex	2026-12-25T01:22:10.986969+01:00
 https://en.wikipedia.org/wiki/Physical_chemistry	CLAIMED	pop-os:11643:codex	2026-12-24T22:12:28.487592+01:00
 https://en.wikipedia.org/wiki/Climate	POSTED
 https://en.wikipedia.org/wiki/Water_cycle	POSTED
