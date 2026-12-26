@@ -646,7 +646,7 @@ https://en.wikipedia.org/wiki/Great_Depression	DONE	gpt-6-luna@codex	review=gpt-
 https://en.wikipedia.org/wiki/Industrial_Revolution	POSTED
 
 https://en.wikipedia.org/wiki/Meiji_Restoration	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
-https://en.wikipedia.org/wiki/Reformation		claude-haiku-5-5@claude_code
+https://en.wikipedia.org/wiki/Reformation	CLAIMED	pop-os:896922:codex	2026-12-26T12:19:23.372259+01:00
 
 https://en.wikipedia.org/wiki/Russian_Revolution		claude-haiku-5-5@claude_code
 
