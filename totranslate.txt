@@ -654,7 +654,8 @@ https://en.wikipedia.org/wiki/Qing_dynasty	DONE	gpt-6-luna@codex	review=gpt-6-lu
 
 
 # Vital articles: Geography (List of articles every Wikipedia should have)
-https://en.wikipedia.org/wiki/City	CLAIMED	pop-os:896922:codex	2026-12-26T15:43:41.853341+01:00
+https://en.wikipedia.org/wiki/City	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Continent	POSTED
 https://en.wikipedia.org/wiki/Forest	POSTED
