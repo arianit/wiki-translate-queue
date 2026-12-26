@@ -665,7 +665,7 @@ https://en.wikipedia.org/wiki/North_Pole	POSTED
 https://en.wikipedia.org/wiki/Ocean	POSTED
 https://en.wikipedia.org/wiki/River	POSTED
 https://en.wikipedia.org/wiki/Sea	POSTED
-https://en.wikipedia.org/wiki/South_Pole		claude-sonnet-5-5@claude_code
+https://en.wikipedia.org/wiki/South_Pole	CLAIMED	pop-os:896922:codex	2026-12-26T15:51:32.388516+01:00
 https://en.wikipedia.org/wiki/Antarctica		claude-sonnet-5-5@claude_code
 https://en.wikipedia.org/wiki/Asia	POSTED
 https://en.wikipedia.org/wiki/Middle_East	POSTED
