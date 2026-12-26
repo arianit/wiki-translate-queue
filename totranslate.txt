@@ -650,7 +650,7 @@ https://en.wikipedia.org/wiki/Reformation	DONE	gpt-6-luna@codex	review=gpt-6-lun
 
 https://en.wikipedia.org/wiki/Russian_Revolution	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 
-https://en.wikipedia.org/wiki/Qing_dynasty		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Qing_dynasty	CLAIMED	pop-os:896922:codex	2026-12-26T14:27:11.868972+01:00
 
 
 # Vital articles: Geography (List of articles every Wikipedia should have)
