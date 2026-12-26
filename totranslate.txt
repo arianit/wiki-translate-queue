@@ -638,7 +638,7 @@ https://en.wikipedia.org/wiki/Arab%E2%80%93Israeli_conflict	DONE	claude-haiku-5-
 https://en.wikipedia.org/wiki/Apartheid	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/British_Empire	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Cold_War		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Cold_War	CLAIMED	pop-os:896922:codex	2026-12-26T11:32:58.761635+01:00
 	DONE	claude-haiku-5-5@claude_code	review=claude-haiku-5-5@claude_code
 https://en.wikipedia.org/wiki/French_Revolution	POSTED
 https://en.wikipedia.org/wiki/Great_Depression	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
