@@ -666,7 +666,7 @@ https://en.wikipedia.org/wiki/Ocean	POSTED
 https://en.wikipedia.org/wiki/River	POSTED
 https://en.wikipedia.org/wiki/Sea	POSTED
 https://en.wikipedia.org/wiki/South_Pole	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Antarctica		claude-sonnet-5-5@claude_code
+https://en.wikipedia.org/wiki/Antarctica	CLAIMED	pop-os:12894:codex	2026-12-30T17:09:38.022877+01:00
 https://en.wikipedia.org/wiki/Asia	POSTED
 https://en.wikipedia.org/wiki/Middle_East	POSTED
 https://en.wikipedia.org/wiki/Oceania	POSTED
