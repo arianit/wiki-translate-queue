@@ -672,7 +672,7 @@ https://en.wikipedia.org/wiki/Middle_East	POSTED
 https://en.wikipedia.org/wiki/Oceania	POSTED
 https://en.wikipedia.org/wiki/South_America	POSTED
 https://en.wikipedia.org/wiki/Ethiopia	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Sudan	CLAIMED	pop-os:12894:codex	2026-12-30T19:38:53.280386+01:00
+https://en.wikipedia.org/wiki/Sudan	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Tanzania		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Iraq		gpt-6-luna@codex
