@@ -705,7 +705,7 @@ https://en.wikipedia.org/wiki/Damascus	DONE	gpt-6-luna@codex	review=gpt-6-luna@c
 https://en.wikipedia.org/wiki/Delhi	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Dhaka	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Dubai	CLAIMED	pop-os:12894:codex	2026-12-31T21:44:34.659704+01:00
+https://en.wikipedia.org/wiki/Dubai	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Jakarta		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
