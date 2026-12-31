@@ -688,7 +688,7 @@ https://en.wikipedia.org/wiki/Cairo	DONE	gpt-6-luna@codex	review=gpt-6-luna@code
 https://en.wikipedia.org/wiki/Cape_Town	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Kinshasa	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Lagos		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Lagos	CLAIMED	pop-os:12894:codex	2026-12-31T02:08:34.572963+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Nairobi		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
