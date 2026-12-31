@@ -690,7 +690,7 @@ https://en.wikipedia.org/wiki/Kinshasa	DONE	gpt-6-luna@codex	review=gpt-6-luna@c
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Lagos	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Nairobi	CLAIMED	pop-os:12894:codex	2026-12-31T12:19:43.567467+01:00
+https://en.wikipedia.org/wiki/Nairobi	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Baghdad		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
@@ -966,7 +966,19 @@ https://it.wikipedia.org/wiki/Chiesa_di_San_Niccol%C3%B2_dei_Greci	DONE	gpt-6-lu
 https://it.wikipedia.org/wiki/San_Benedetto_Ullano	DONE	 opencode-go/deepseek-v4.1-flash@opencode_go	review=gpt-6-luna@codex
 
 
-
+#MUSIC
+https://en.wikipedia.org/wiki/Song
+https://en.wikipedia.org/wiki/Blues
+https://en.wikipedia.org/wiki/Classical_music
+https://en.wikipedia.org/wiki/Opera
+https://en.wikipedia.org/wiki/Symphony
+https://en.wikipedia.org/wiki/Electronic_music
+https://en.wikipedia.org/wiki/Flamenco
+https://en.wikipedia.org/wiki/Hip_hop_music
+https://en.wikipedia.org/wiki/Jazz
+https://en.wikipedia.org/wiki/Reggae
+https://en.wikipedia.org/wiki/Rock_music
+https://en.wikipedia.org/wiki/Samba
 
 
 
