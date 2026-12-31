@@ -692,7 +692,7 @@ https://en.wikipedia.org/wiki/Lagos	DONE	gpt-6-luna@codex	review=gpt-6-luna@code
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Nairobi	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Baghdad		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Baghdad	CLAIMED	pop-os:12894:codex	2026-12-31T17:59:52.842047+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Bangkok		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
