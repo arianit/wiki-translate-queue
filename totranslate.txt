@@ -709,7 +709,7 @@ https://en.wikipedia.org/wiki/Dubai	DONE	gpt-6-luna@codex	review=gpt-6-luna@code
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Jakarta	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Jerusalem		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Jerusalem	CLAIMED	pop-os:12894:codex	2027-01-01T00:15:50.032485+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Karachi		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
