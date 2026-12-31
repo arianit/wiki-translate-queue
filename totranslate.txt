@@ -700,7 +700,7 @@ https://en.wikipedia.org/wiki/Bangkok	DONE	gpt-6-luna@codex	review=gpt-6-luna@co
 https://en.wikipedia.org/wiki/Beijing	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Damascus		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Damascus	CLAIMED	pop-os:12894:codex	2026-12-31T19:43:31.540230+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Delhi	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Dhaka		gpt-6-luna@codex
