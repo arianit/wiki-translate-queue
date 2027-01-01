@@ -774,7 +774,7 @@ https://en.wikipedia.org/wiki/Niger_River	DONE	gpt-6-luna@codex	review=gpt-6-lun
 https://en.wikipedia.org/wiki/Nile	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/North_Sea	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Pacific_Ocean	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Panama_Canal		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Panama_Canal	CLAIMED	pop-os:1339061:codex	2027-01-01T18:47:28.871006+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Rhine		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
