@@ -759,7 +759,8 @@ https://en.wikipedia.org/wiki/Black_Sea	POSTED
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Caribbean_Sea	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Caspian_Sea	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Congo_River	CLAIMED	pop-os:1339061:codex	2027-01-01T18:42:30.916851+01:00
+https://en.wikipedia.org/wiki/Congo_River	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Ganges	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Great_Barrier_Reef	CLAIMED	pop-os:1672786:codex	2026-12-21T18:54:39.469459+01:00
