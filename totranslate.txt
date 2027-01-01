@@ -820,7 +820,7 @@ https://en.wikipedia.org/wiki/Computer	POSTED
 https://en.wikipedia.org/wiki/Information_technology	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Internet	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Operating_system	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Programming_language	CLAIMED	pop-os:1672786:codex	2026-12-21T18:54:49.358376+01:00
+https://en.wikipedia.org/wiki/Programming_language	CLAIMED	pop-os:1339061:codex	2027-01-01T21:47:42.700431+01:00
 https://en.wikipedia.org/wiki/Software	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Renewable_energy	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Electricity	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
