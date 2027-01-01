@@ -830,7 +830,7 @@ https://en.wikipedia.org/wiki/Glass	POSTED	gpt-6-luna@codex	review=gpt-6-luna@co
 https://en.wikipedia.org/wiki/Paper	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Plastic	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Wood	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Transport		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Transport	CLAIMED	pop-os:1339061:codex	2027-01-01T21:47:50.255446+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Aircraft	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Bicycle	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
