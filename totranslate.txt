@@ -720,7 +720,7 @@ https://en.wikipedia.org/wiki/Mecca	DONE	gpt-6-luna@codex	review=gpt-6-luna@code
 https://en.wikipedia.org/wiki/Mumbai	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Seoul		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Seoul	CLAIMED	pop-os:1339061:codex	2027-01-01T09:52:49.368919+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Shanghai	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Tehran		gpt-6-luna@codex
