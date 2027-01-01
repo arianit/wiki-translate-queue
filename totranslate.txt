@@ -747,7 +747,7 @@ https://en.wikipedia.org/wiki/Bogot%C3%A1	DONE	claude-sonnet-5-5@claude_code	rev
 https://en.wikipedia.org/wiki/Buenos_Aires	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Rio_de_Janeiro	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/S%C3%A3o_Paulo	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Sydney		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Sydney	CLAIMED	pop-os:1339061:codex	2027-01-01T17:03:00.695919+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Amazon_River		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
