@@ -788,7 +788,7 @@ https://en.wikipedia.org/wiki/Volga	DONE	gpt-6-luna@codex	review=gpt-6-luna@code
 https://en.wikipedia.org/wiki/Yangtze	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Yellow_River	CLAIMED	pop-os:1339061:codex	2027-01-01T20:24:29.684786+01:00
+https://en.wikipedia.org/wiki/Yellow_River	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Alps	POSTED	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Andes	POSTED
