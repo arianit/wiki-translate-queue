@@ -732,7 +732,7 @@ https://en.wikipedia.org/wiki/Amsterdam	DONE	gpt-6-luna@codex	review=gpt-6-luna@
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Athens	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Berlin		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Berlin	CLAIMED	pop-os:1339061:codex	2027-01-01T15:14:15.733834+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/City_of_Brussels	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Istanbul	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
