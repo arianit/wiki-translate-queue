@@ -794,7 +794,7 @@ https://en.wikipedia.org/wiki/Alps	POSTED	gpt-6-luna@codex	review=gpt-6-luna@cod
 https://en.wikipedia.org/wiki/Andes	POSTED
 https://en.wikipedia.org/wiki/Himalayas	POSTED
 https://en.wikipedia.org/wiki/Mount_Kilimanjaro	POSTED
-https://en.wikipedia.org/wiki/Rocky_Mountains		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Rocky_Mountains	CLAIMED	pop-os:1339061:codex	2027-01-01T21:14:56.910642+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Sahara	POSTED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
