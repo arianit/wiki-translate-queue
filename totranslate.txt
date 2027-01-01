@@ -749,7 +749,7 @@ https://en.wikipedia.org/wiki/Rio_de_Janeiro	DONE	gpt-6-luna@codex	review=gpt-6-
 https://en.wikipedia.org/wiki/S%C3%A3o_Paulo	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Sydney	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Amazon_River		gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Amazon_River	CLAIMED	pop-os:1339061:codex	2027-01-01T18:37:05.538079+01:00
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Arctic_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Atlantic_Ocean	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
