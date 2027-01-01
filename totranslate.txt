@@ -711,7 +711,7 @@ https://en.wikipedia.org/wiki/Jakarta	DONE	gpt-6-luna@codex	review=gpt-6-luna@co
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Jerusalem	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
-https://en.wikipedia.org/wiki/Karachi	CLAIMED	pop-os:12894:codex	2027-01-01T02:04:06.031990+01:00
+https://en.wikipedia.org/wiki/Karachi	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Kolkata		gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
