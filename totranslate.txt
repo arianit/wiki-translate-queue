@@ -998,7 +998,7 @@ https://en.wikipedia.org/wiki/FIFA	POSTED	gpt-6-luna@codex	review=gpt-6-luna@cod
 https://en.wikipedia.org/wiki/UEFA	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Association_football	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/FIFA_World_Cup	CLAIMED	pop-os:1339061:codex	2027-01-02T06:00:35.994525+01:00
+https://en.wikipedia.org/wiki/FIFA_World_Cup	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup
 https://en.wikipedia.org/wiki/UEFA_Champions_League
 https://en.wikipedia.org/wiki/UEFA_Europa_League
