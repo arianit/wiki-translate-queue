@@ -154,7 +154,7 @@ https://en.wikipedia.org/wiki/Chemical_compound	POSTED
 https://en.wikipedia.org/wiki/Chemical_element	POSTED
 https://en.wikipedia.org/wiki/Organic_chemistry	POSTED
 https://en.wikipedia.org/wiki/Molecule	POSTED
-https://en.wikipedia.org/wiki/Analytical_chemistry	CLAIMED	pop-os:1339061:codex	2027-01-01T09:04:28.073498+01:00
+https://en.wikipedia.org/wiki/Analytical_chemistry	CLAIMED	pop-os:2725548:codex	2027-01-02T13:54:32.556044+01:00
 https://en.wikipedia.org/wiki/Physical_chemistry	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Climate	POSTED
