@@ -43,7 +43,7 @@ https://en.wikipedia.org/wiki/Major_depressive_disorder	POSTED
 https://en.wikipedia.org/wiki/Asthma	POSTED
 https://en.wikipedia.org/wiki/Chronic_obstructive_pulmonary_disease	POSTED
 https://en.wikipedia.org/wiki/Pregnancy	POSTED
-https://en.wikipedia.org/wiki/Sexually_transmitted_infection	CLAIMED	pop-os:1339061:codex	2027-01-01T09:03:58.597672+01:00
+https://en.wikipedia.org/wiki/Sexually_transmitted_infection	CLAIMED	pop-os:2725548:codex	2027-01-02T13:53:59.205214+01:00
 https://en.wikipedia.org/wiki/Childbirth	POSTED
 https://en.wikipedia.org/wiki/Birth_control	POSTED
 https://en.wikipedia.org/wiki/Ovarian_cancer	POSTED
@@ -1010,3 +1010,63 @@ https://en.wikipedia.org/wiki/Judo	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Basketball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Volleyball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Handball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+
+# Vital articles: Science (List of articles every Wikipedia should have)
+https://en.wikipedia.org/wiki/Milky_Way
+https://en.wikipedia.org/wiki/Organic_compound
+https://en.wikipedia.org/wiki/DNA
+https://en.wikipedia.org/wiki/Enzyme
+https://en.wikipedia.org/wiki/Hormone
+https://en.wikipedia.org/wiki/Protein
+https://en.wikipedia.org/wiki/Suicide
+https://en.wikipedia.org/wiki/Endangered_species
+https://en.wikipedia.org/wiki/Taxonomy_(biology)
+https://en.wikipedia.org/wiki/Species
+https://en.wikipedia.org/wiki/Digestion
+https://en.wikipedia.org/wiki/Photosynthesis
+https://en.wikipedia.org/wiki/Sex
+https://en.wikipedia.org/wiki/Nematode
+https://en.wikipedia.org/wiki/Mollusca
+https://en.wikipedia.org/wiki/Arthropod
+https://en.wikipedia.org/wiki/Insect
+https://en.wikipedia.org/wiki/Ant
+https://en.wikipedia.org/wiki/Bee
+https://en.wikipedia.org/wiki/Mosquito
+https://en.wikipedia.org/wiki/Spider
+https://en.wikipedia.org/wiki/Chordate
+https://en.wikipedia.org/wiki/Amphibian
+https://en.wikipedia.org/wiki/Bird
+https://en.wikipedia.org/wiki/Chicken
+https://en.wikipedia.org/wiki/Columbidae
+https://en.wikipedia.org/wiki/Fish
+https://en.wikipedia.org/wiki/Shark
+https://en.wikipedia.org/wiki/Mammal
+https://en.wikipedia.org/wiki/Camel
+https://en.wikipedia.org/wiki/Cattle
+https://en.wikipedia.org/wiki/Cetacean
+https://en.wikipedia.org/wiki/Dog
+https://en.wikipedia.org/wiki/Horse
+https://en.wikipedia.org/wiki/Sheep
+https://en.wikipedia.org/wiki/Rodent
+https://en.wikipedia.org/wiki/Pig
+https://en.wikipedia.org/wiki/Primate
+https://en.wikipedia.org/wiki/Reptile
+https://en.wikipedia.org/wiki/Dinosaur
+https://en.wikipedia.org/wiki/Snake
+https://en.wikipedia.org/wiki/Flower
+https://en.wikipedia.org/wiki/Fruit
+https://en.wikipedia.org/wiki/Tree
+https://en.wikipedia.org/wiki/Blood
+https://en.wikipedia.org/wiki/Heart
+https://en.wikipedia.org/wiki/Gastrointestinal_tract
+https://en.wikipedia.org/wiki/Large_intestine
+https://en.wikipedia.org/wiki/Small_intestine
+https://en.wikipedia.org/wiki/Liver
+https://en.wikipedia.org/wiki/Brain
+https://en.wikipedia.org/wiki/Nerve
+https://en.wikipedia.org/wiki/Sensory_nervous_system
+https://en.wikipedia.org/wiki/Ear
+https://en.wikipedia.org/wiki/Nose
+https://en.wikipedia.org/wiki/Eye
+https://en.wikipedia.org/wiki/Taste
+https://en.wikipedia.org/wiki/Respiratory_system
