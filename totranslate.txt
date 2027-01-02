@@ -1000,7 +1000,7 @@ https://en.wikipedia.org/wiki/UEFA	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Association_football	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/FIFA_World_Cup	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/UEFA_Champions_League
+https://en.wikipedia.org/wiki/UEFA_Champions_League	CLAIMED	pop-os:1339061:codex	2027-01-02T07:20:58.806962+01:00
 https://en.wikipedia.org/wiki/UEFA_Europa_League
 https://en.wikipedia.org/wiki/UEFA_Conference_League
 https://en.wikipedia.org/wiki/UEFA_European_Championship
