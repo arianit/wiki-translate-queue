@@ -985,7 +985,7 @@ https://en.wikipedia.org/wiki/Opera	DONE	gpt-6-luna@codex	review=gpt-6-luna@code
 https://en.wikipedia.org/wiki/Symphony	CLAIMED	pop-os:1339061:codex	2027-01-02T00:57:22.088197+01:00
 https://en.wikipedia.org/wiki/Electronic_music	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Flamenco	CLAIMED	pop-os:1339061:codex	2027-01-02T02:10:40.873044+01:00
-https://en.wikipedia.org/wiki/Hip_hop_music	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
+https://en.wikipedia.org/wiki/Hip-hop
 https://en.wikipedia.org/wiki/Jazz	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Reggae	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Rock_music	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
@@ -1008,5 +1008,5 @@ https://en.wikipedia.org/wiki/UEFA_Nations_League	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Judo	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Basketball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Volleyball	CLAIMED	pop-os:1339061:codex	2027-01-02T10:20:36.588884+01:00
+https://en.wikipedia.org/wiki/Volleyball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Handball
