@@ -1004,7 +1004,8 @@ https://en.wikipedia.org/wiki/UEFA_Champions_League	DONE	gpt-6-luna@codex	review
 https://en.wikipedia.org/wiki/UEFA_Europa_League	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/UEFA_Conference_League	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/UEFA_European_Championship	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/UEFA_Nations_League	CLAIMED	pop-os:1339061:codex	2027-01-02T09:03:45.483724+01:00
+https://en.wikipedia.org/wiki/UEFA_Nations_League	FAILED	gpt-6-luna@codex
+# reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Judo
 https://en.wikipedia.org/wiki/Basketball
 https://en.wikipedia.org/wiki/Volleyball
