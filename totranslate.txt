@@ -924,7 +924,7 @@ https://en.wikipedia.org/wiki/Handball	DONE	gpt-6-luna@codex	review=gpt-6-luna@c
 
 # Vital articles: Science (List of articles every Wikipedia should have)
 https://en.wikipedia.org/wiki/Milky_Way	CLAIMED	pop-os:2725548:codex	2027-01-02T13:56:05.266887+01:00
-https://en.wikipedia.org/wiki/Organic_compound	CLAIMED	pop-os:2725548:codex	2027-01-02T14:32:44.562179+01:00
+https://en.wikipedia.org/wiki/Organic_compound	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/DNA
 https://en.wikipedia.org/wiki/Enzyme
 https://en.wikipedia.org/wiki/Hormone
