@@ -1007,6 +1007,6 @@ https://en.wikipedia.org/wiki/UEFA_European_Championship	DONE	gpt-6-luna@codex	r
 https://en.wikipedia.org/wiki/UEFA_Nations_League	FAILED	gpt-6-luna@codex
 # reason: translation did not complete (see run.log for this article)
 https://en.wikipedia.org/wiki/Judo	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Basketball	CLAIMED	pop-os:1339061:codex	2027-01-02T09:30:35.134917+01:00
+https://en.wikipedia.org/wiki/Basketball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Volleyball
 https://en.wikipedia.org/wiki/Handball
