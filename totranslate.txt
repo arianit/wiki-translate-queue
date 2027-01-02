@@ -985,7 +985,7 @@ https://en.wikipedia.org/wiki/Opera	DONE	gpt-6-luna@codex	review=gpt-6-luna@code
 https://en.wikipedia.org/wiki/Symphony	CLAIMED	pop-os:1339061:codex	2027-01-02T00:57:22.088197+01:00
 https://en.wikipedia.org/wiki/Electronic_music	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Flamenco	CLAIMED	pop-os:1339061:codex	2027-01-02T02:10:40.873044+01:00
-https://en.wikipedia.org/wiki/Hip_hop_music	CLAIMED	pop-os:1339061:codex	2027-01-02T02:10:56.207931+01:00
+https://en.wikipedia.org/wiki/Hip_hop_music	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Jazz
 https://en.wikipedia.org/wiki/Reggae
 https://en.wikipedia.org/wiki/Rock_music
