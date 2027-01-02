@@ -1009,4 +1009,4 @@ https://en.wikipedia.org/wiki/UEFA_Nations_League	FAILED	gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Judo	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Basketball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/Volleyball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/Handball	CLAIMED	pop-os:1339061:codex	2027-01-02T11:59:53.414477+01:00
+https://en.wikipedia.org/wiki/Handball	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
