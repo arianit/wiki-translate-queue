@@ -1001,7 +1001,7 @@ https://en.wikipedia.org/wiki/Association_football	DONE	gpt-6-luna@codex	review=
 https://en.wikipedia.org/wiki/FIFA_World_Cup	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/FIFA_Women's_World_Cup	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
 https://en.wikipedia.org/wiki/UEFA_Champions_League	DONE	gpt-6-luna@codex	review=gpt-6-luna@codex
-https://en.wikipedia.org/wiki/UEFA_Europa_League
+https://en.wikipedia.org/wiki/UEFA_Europa_League	CLAIMED	pop-os:1339061:codex	2027-01-02T07:48:36.530941+01:00
 https://en.wikipedia.org/wiki/UEFA_Conference_League
 https://en.wikipedia.org/wiki/UEFA_European_Championship
 https://en.wikipedia.org/wiki/UEFA_Nations_League
